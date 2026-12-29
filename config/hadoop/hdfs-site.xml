@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<configuration>
+  <!-- One machine, so one copy of each block -->
+  <property><name>dfs.replication</name><value>1</value></property>
+  <property><name>dfs.namenode.name.dir</name><value>file://${user.home}/airbnb-hdfs/namenode</value></property>
+  <property><name>dfs.datanode.data.dir</name><value>file://${user.home}/airbnb-hdfs/datanode</value></property>
+</configuration>

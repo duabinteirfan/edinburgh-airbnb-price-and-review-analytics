@@ -1,0 +1,17 @@
+# Raw and row-level data: rebuilt by the scripts, and reviews contain personal data
+data/raw/*
+data/processed/*
+# Secrets
+keys/
+*.key
+*.env
+.env
+*credentials*.json
+*service_account*.json
+# Python and system files
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+spark-warehouse/
+metastore_db/
+logs/

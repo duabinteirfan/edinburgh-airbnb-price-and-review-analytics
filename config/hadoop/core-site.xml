@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<configuration>
+  <!-- Default file system: this machine, port 9000 -->
+  <property><name>fs.defaultFS</name><value>hdfs://localhost:9000</value></property>
+  <property><name>hadoop.tmp.dir</name><value>${user.home}/airbnb-hdfs/tmp</value></property>
+</configuration>
