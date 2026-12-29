@@ -1,0 +1,3 @@
+room_type,listings,spearman,mean_sentiment,mean_rating
+Entire home/apt,3654.0,0.31,0.411,4.795
+Private room,1453.0,0.309,0.42,4.828

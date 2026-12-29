@@ -1,0 +1,6 @@
+group,listings,mean_sentiment,mean_rating,median_rating,share_high
+1 (least positive),1029,0.346,4.66,4.71,0.384
+2,1030,0.396,4.799,4.84,0.604
+3,1032,0.417,4.835,4.87,0.69
+4,1021,0.435,4.857,4.89,0.763
+5 (most positive),1028,0.475,4.868,4.91,0.782
