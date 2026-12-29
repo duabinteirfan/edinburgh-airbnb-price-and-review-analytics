@@ -1,0 +1,501 @@
+review_id,listing_id,date,neighbourhood,room_type,price,sim_nights_stayed,topics
+1246295375122118235,4742940,2024-09-15,Canonmills and New Town North,Entire home/apt,,2,location
+1190447547224083196,42860657,2024-06-30,Broughton South,Private room,114.0,7,comfort
+1255064407214349838,733971387952943331,2024-09-27,Balgreen and Roseburn,Private room,76.0,5,host
+1250686111365508528,649335497970378489,2024-09-21,Gorgie East,Entire home/apt,280.0,4,location
+1199227510218216628,33272355,2024-07-12,Balgreen and Roseburn,Entire home/apt,,1,
+1258690354727988456,8999679,2024-10-02,Deans Village,Entire home/apt,210.33,4,
+1063695178172970601,122930,2024-01-07,Meadowbank and Abbeyhill North,Entire home/apt,157.0,1,"location, host"
+1177437168975330916,628083173008310827,2024-06-12,Deans Village,Entire home/apt,207.0,5,
+1192728080973571574,604893603605756979,2024-07-03,Comely Bank,Entire home/apt,237.4,3,
+1164416426615625689,26808110,2024-05-25,The Shore and Constitution Street,Entire home/apt,195.0,1,cleanliness
+1078880854966665140,27515332,2024-01-28,New Town East and Gayfield,Entire home/apt,211.33,1,"cleanliness, host, comfort"
+1313015601683150517,45748554,2024-12-16,"Old Town, Princes Street and Leith Street",Entire home/apt,,7,location
+1060797081965426218,41581378,2024-01-03,Meadows and Southside,Entire home/apt,189.0,2,"location, cleanliness, comfort"
+1247089517104934996,21657625,2024-09-16,Deans Village,Entire home/apt,284.85,7,location
+1297822523006818132,21709993,2024-11-25,"Old Town, Princes Street and Leith Street",Private room,185.0,1,
+1194815419121232239,934101969856770603,2024-07-06,"Old Town, Princes Street and Leith Street",Entire home/apt,300.0,7,location
+1221630283196802401,1174634069569794597,2024-08-12,Hillside and Calton Hill,Entire home/apt,,6,
+1216622949169889893,1028871079420132189,2024-08-05,"Old Town, Princes Street and Leith Street",Entire home/apt,211.5,1,location
+1149888361971329202,21752314,2024-05-05,Deans Village,Entire home/apt,303.0,2,"location, comfort, noise"
+1310089117643902229,39622874,2024-12-12,"Old Town, Princes Street and Leith Street",Entire home/apt,313.7,5,"location, host"
+1207918718261732402,51837796,2024-07-24,Slateford and Chesser,Entire home/apt,219.0,3,
+1302120255633663101,1110019557347311303,2024-12-01,South Gyle,Entire home/apt,125.0,5,host
+1220905135037126442,19695990,2024-08-11,Pilrig,Private room,91.0,6,host
+1216564556755801436,42988036,2024-08-05,Gorgie East,Private room,149.67,3,
+1286912288709707884,53569923,2024-11-10,Tollcross,Entire home/apt,180.0,5,"host, comfort"
+1235486468104068778,919594691636092936,2024-08-31,Pilrig,Private room,82.0,4,"cleanliness, host, comfort"
+1206496832008454327,34738027,2024-07-22,Hillside and Calton Hill,Entire home/apt,261.0,6,"location, host"
+1249961385584312536,33329858,2024-09-20,Marchmont West,Entire home/apt,310.33,3,location
+1266601082265915869,666556105589833900,2024-10-13,Deans Village,Entire home/apt,325.0,6,"location, host, comfort"
+1157193263562104812,27427564,2024-05-15,Polwarth,Entire home/apt,108.56,5,
+1313706996004518102,697066221152549869,2024-12-17,Leith (Albert Street),Private room,109.33,3,"cleanliness, host"
+1227493704106273120,656594861876438090,2024-08-20,Leith (Albert Street),Entire home/apt,,3,
+1271736814621489133,1068033884770928985,2024-10-20,"Canongate, Southside and Dumbiedykes",Entire home/apt,243.0,5,"location, cleanliness, comfort, noise"
+1083987570410838166,45794439,2024-02-04,Broughton South,Entire home/apt,370.0,5,location
+1091987442817138617,699698114993589935,2024-02-15,"Old Town, Princes Street and Leith Street",Entire home/apt,262.5,3,comfort
+1197725478177662781,44008361,2024-07-10,"Old Town, Princes Street and Leith Street",Entire home/apt,269.0,3,location
+1276792954602011136,679648422386977116,2024-10-27,Slateford and Chesser,Entire home/apt,180.0,7,
+1204971450751701905,52462020,2024-07-20,"Old Town, Princes Street and Leith Street",Entire home/apt,287.67,2,
+1131111729177890614,1075325378009796187,2024-04-09,Polwarth,Entire home/apt,135.96,4,
+1220224018071939610,30504184,2024-08-10,"Old Town, Princes Street and Leith Street",Entire home/apt,265.5,7,comfort
+1264379045586130949,675158322393690471,2024-10-10,The Shore and Constitution Street,Entire home/apt,245.0,7,location
+1149930334872983460,112625,2024-05-05,Meadows and Southside,Entire home/apt,436.0,4,location
+1297750281573233454,686889995887468934,2024-11-25,"Old Town, Princes Street and Leith Street",Entire home/apt,395.0,4,"location, host, comfort"
+1197071255840064706,52124253,2024-07-09,Boswall and Pilton,Private room,101.5,1,cleanliness
+1109386075703619965,44934549,2024-03-10,Broughton North and Powderhall,Private room,43.0,5,host
+1115131574697897413,36283124,2024-03-18,"Old Town, Princes Street and Leith Street",Entire home/apt,209.0,6,location
+1134755395596900007,13956485,2024-04-14,Corstorphine,Entire home/apt,160.0,6,location
+1188308989599399965,34931669,2024-06-27,Merchiston and Greenhill,Entire home/apt,500.0,5,"location, comfort"
+1160737392934173768,42988036,2024-05-20,Gorgie East,Private room,149.67,3,comfort
+1200680764621673332,49264658,2024-07-14,Gilmerton South and the Murrays,Private room,85.0,6,"location, cleanliness"
+1184730658432703004,1044895006589190653,2024-06-22,Moredun and Craigour,Private room,94.0,7,"host, comfort"
+1251348939159629290,9253913,2024-09-22,Stockbridge,Entire home/apt,261.1,3,location
+1233232842209506212,35209240,2024-08-28,Newington and Dalkeith Road,Entire home/apt,465.67,7,location
+1156420940002901161,21053333,2024-05-14,"Canongate, Southside and Dumbiedykes",Entire home/apt,232.6,7,host
+1197746967830950685,1705648,2024-07-10,"Old Town, Princes Street and Leith Street",Entire home/apt,147.0,1,"location, cleanliness, host"
+1302151286126384803,1214559978555239893,2024-12-01,"Old Town, Princes Street and Leith Street",Entire home/apt,338.0,7,
+1274521615997967615,1214559978555239893,2024-10-24,"Old Town, Princes Street and Leith Street",Entire home/apt,338.0,1,
+1281842730088728630,1081860498459281880,2024-11-03,Pilrig,Entire home/apt,189.0,3,host
+1317364374498879052,1226054,2024-12-22,"Old Town, Princes Street and Leith Street",Entire home/apt,200.0,1,"location, host, comfort"
+1147030923467987666,747211918528478430,2024-05-01,North Leith and Newhaven,Entire home/apt,95.93,3,location
+1099912698929509969,12929512,2024-02-26,New Town East and Gayfield,Private room,124.0,4,"location, comfort"
+1251387064649187409,1132972152462160173,2024-09-22,"Blackford, West Mains and Mayfield Road",Private room,124.0,3,location
+1260124070458490074,1207233556553502036,2024-10-04,"Canongate, Southside and Dumbiedykes",Entire home/apt,185.0,6,comfort
+1191909770035430944,678808159905038707,2024-07-02,Meadows and Southside,Private room,125.0,3,
+1254272748688214401,649982798962705920,2024-09-26,Bonnington,Private room,150.0,3,"location, cleanliness, host"
+1260060093552433415,1038495240660527418,2024-10-04,"Old Town, Princes Street and Leith Street",Entire home/apt,,5,
+1179588677495397133,50235944,2024-06-15,Meadows and Southside,Entire home/apt,398.0,1,"location, cleanliness, host, comfort"
+1312986697160497285,847685109251766461,2024-12-16,Craiglockhart,Private room,89.0,5,
+1225315246551514680,53756190,2024-08-17,West Pilton,Private room,75.77,5,"cleanliness, host"
+1062253462350278375,49269300,2024-01-05,"Canongate, Southside and Dumbiedykes",Entire home/apt,129.5,3,"comfort, value"
+1236107825876848798,919659507300569949,2024-09-01,Willowbrae and Duddingston Village,Entire home/apt,203.5,1,"host, comfort"
+1300710460517368965,12717168,2024-11-29,Deans Village,Entire home/apt,312.0,7,"location, cleanliness"
+1318792266516293634,30371995,2024-12-24,Hillside and Calton Hill,Entire home/apt,238.43,4,"location, cleanliness"
+1317390382472701015,927482944062231878,2024-12-22,Meadows and Southside,Entire home/apt,219.0,6,"location, cleanliness, host, comfort"
+1176046401321796448,715148964293232895,2024-06-10,Balgreen and Roseburn,Entire home/apt,312.0,1,"location, cleanliness"
+1281808720242500735,790131263105259858,2024-11-03,Gorgie West,Private room,95.0,2,"cleanliness, host"
+1297812672366264281,30264994,2024-11-25,Marchmont West,Entire home/apt,316.0,1,
+1144881821887225300,32706616,2024-04-28,Western Harbour and Leith Docks,Entire home/apt,,5,cleanliness
+1132526783734687651,26081040,2024-04-11,New Town East and Gayfield,Entire home/apt,474.0,6,
+1229582300320401609,48714828,2024-08-23,"Old Town, Princes Street and Leith Street",Private room,,6,"location, value"
+1176740962022411425,43834431,2024-06-11,Northfield and Piershill,Private room,78.0,5,
+1160746884203608055,16913019,2024-05-20,New Town West,Entire home/apt,377.0,4,"location, comfort"
+1279010287850443541,874759368407325798,2024-10-30,Granton and Royston Mains,Private room,105.1,1,"cleanliness, comfort"
+1124583647451731798,29208865,2024-03-31,Broughton South,Entire home/apt,232.43,1,
+1309353943772569179,22096190,2024-12-11,"Old Town, Princes Street and Leith Street",Entire home/apt,305.0,3,"location, comfort"
+1223793419619988950,40281269,2024-08-15,Tollcross,Entire home/apt,150.0,3,"location, cleanliness"
+1240538569676377997,27570011,2024-09-07,Portobello,Private room,100.0,1,
+1286234403361322990,1218811924153320296,2024-11-09,South Gyle,Private room,97.0,2,host
+1209289025668547061,36621078,2024-07-26,"Old Town, Princes Street and Leith Street",Entire home/apt,219.5,4,
+1159289451889797100,928783245476489988,2024-05-18,Broughton South,Private room,127.5,5,
+1125214891469808114,656323833982570828,2024-04-01,Broughton South,Entire home/apt,378.0,7,host
+1302911900431558779,9807221,2024-12-02,South Leith,Entire home/apt,,6,
+1167267690228292409,1145727877819855660,2024-05-29,Newington and Dalkeith Road,Entire home/apt,180.0,5,location
+1165082654110108277,41789416,2024-05-26,Canonmills and New Town North,Private room,,2,host
+1133979733784066745,14225280,2024-04-13,Tollcross,Entire home/apt,382.0,4,
+1244142659005099070,18473197,2024-09-12,The Inch,Entire home/apt,232.0,5,comfort
+1165886240751987344,16515592,2024-05-27,New Town West,Entire home/apt,247.67,5,"location, host"
+1253544508468254460,7773082,2024-09-25,Tollcross,Entire home/apt,250.0,6,location
+1135410996093164616,14685199,2024-04-15,Granton West and Salvesen,Entire home/apt,383.0,5,
+1267276738700465881,15651243,2024-10-14,Tollcross,Entire home/apt,209.33,1,
+1251358026704208466,1120397016694570590,2024-09-22,Currie East,Entire home/apt,225.0,3,"location, cleanliness, host"
+1262296743065471013,112625,2024-10-07,Meadows and Southside,Entire home/apt,436.0,2,"location, cleanliness"
+1224536306108247966,657990168773223658,2024-08-16,Willowbrae and Duddingston Village,Entire home/apt,,2,"location, host"
+1155754028871251046,912177006373217032,2024-05-13,Hillside and Calton Hill,Entire home/apt,227.0,2,"location, comfort"
+1097043131400849297,50874022,2024-02-22,"Canongate, Southside and Dumbiedykes",Entire home/apt,302.0,3,"location, comfort"
+1179605927981018836,53569923,2024-06-15,Tollcross,Entire home/apt,180.0,5,location
+1072357849447639376,49906430,2024-01-19,"Old Town, Princes Street and Leith Street",Entire home/apt,322.0,6,location
+1306453616236974912,1282566262720518904,2024-12-07,"Old Town, Princes Street and Leith Street",Entire home/apt,432.1,2,"location, cleanliness"
+1192735945748858932,576080172441215523,2024-07-03,Broughton South,Private room,124.0,2,
+1085487285722018632,2386004,2024-02-06,"Old Town, Princes Street and Leith Street",Entire home/apt,203.67,7,"location, noise"
+1114413480170127727,49501183,2024-03-17,Stockbridge,Entire home/apt,206.67,2,"location, cleanliness, host, comfort"
+1182575476270713414,31069139,2024-06-19,New Town West,Private room,110.0,6,
+1205705440336090130,667763970514638551,2024-07-21,Fernieside and Moredun South,Private room,97.5,7,host
+1149933495004112373,686889995887468934,2024-05-05,"Old Town, Princes Street and Leith Street",Entire home/apt,395.0,7,location
+1318087898194590283,921785799984002100,2024-12-23,Balgreen and Roseburn,Entire home/apt,251.0,7,
+1272392220897836861,24288,2024-10-21,"Canongate, Southside and Dumbiedykes",Entire home/apt,182.0,4,location
+1295662738440139977,9876418,2024-11-22,South Leith,Entire home/apt,209.5,4,
+1161499013681249009,531292,2024-05-21,"Old Town, Princes Street and Leith Street",Entire home/apt,210.0,7,"location, noise"
+1190540439669914223,27024587,2024-06-30,North Leith and Newhaven,Entire home/apt,72.43,3,location
+1122387912811798659,49906430,2024-03-28,"Old Town, Princes Street and Leith Street",Entire home/apt,322.0,1,
+1219503699165363336,701463685928568644,2024-08-09,Bruntsfield,Entire home/apt,592.0,2,"location, host"
+1231136644391737195,558415409287363075,2024-08-25,Bruntsfield,Entire home/apt,,7,"location, cleanliness"
+1189053197626476984,681240149178885241,2024-06-28,Granton and Royston Mains,Private room,100.0,3,"cleanliness, host"
+1221673174260525228,43312672,2024-08-12,Pilrig,Entire home/apt,159.0,2,
+1184672407599522388,36974997,2024-06-22,The Shore and Constitution Street,Entire home/apt,190.0,7,
+1169467925942950450,26158209,2024-06-01,Stockbridge,Entire home/apt,345.0,3,"location, cleanliness, comfort"
+1194155218049161871,51441023,2024-07-05,Marchmont East and Sciennes,Entire home/apt,245.5,7,location
+1154311839911053355,44994037,2024-05-11,"Canongate, Southside and Dumbiedykes",Entire home/apt,246.0,7,
+1154997822654698528,629024035333256014,2024-05-12,Deans Village,Private room,,4,location
+1282523795398320474,13586705,2024-11-04,Meadowbank and Abbeyhill North,Private room,59.0,5,location
+1191267081364812482,1920609,2024-07-01,"Old Town, Princes Street and Leith Street",Entire home/apt,227.67,5,location
+1135398818115691198,531292,2024-04-15,"Old Town, Princes Street and Leith Street",Entire home/apt,210.0,4,"location, host"
+1165890663178412233,1144993,2024-05-27,"Old Town, Princes Street and Leith Street",Entire home/apt,462.5,1,"location, host, noise"
+1230382101023324814,40749866,2024-08-24,"Old Town, Princes Street and Leith Street",Entire home/apt,184.0,1,location
+1059347366414696850,19757715,2024-01-01,Canonmills and New Town North,Entire home/apt,230.0,4,"location, comfort"
+1089077800409591078,673527962388833606,2024-02-11,Leith (Albert Street),Entire home/apt,186.5,1,
+1257921324224195601,17787831,2024-10-01,South Leith,Entire home/apt,130.0,4,"location, comfort"
+1305715250427537077,51466965,2024-12-06,Canonmills and New Town North,Private room,147.0,3,"location, cleanliness, host, comfort"
+1147702936519959213,53286725,2024-05-02,"Ratho, Ingliston and Gogar",Private room,172.0,2,location
+1109386293794354342,9672658,2024-03-10,Tollcross,Entire home/apt,212.67,7,
+1209342810878993019,14279139,2024-07-26,Trinity,Private room,89.0,5,
+1170181711533051324,54010950,2024-06-02,"Old Town, Princes Street and Leith Street",Entire home/apt,252.52,2,
+1177499284174743471,678710456569598835,2024-06-12,Meadows and Southside,Entire home/apt,270.0,4,
+1112967045617062534,8624109,2024-03-15,Abbeyhill,Entire home/apt,516.6,1,"location, cleanliness"
+1227424987573213274,21844649,2024-08-20,Polwarth,Entire home/apt,,4,
+1060128062535873658,39292917,2024-01-02,"Canongate, Southside and Dumbiedykes",Private room,130.32,2,host
+1281900364423784018,655863147264141546,2024-11-03,Tollcross,Entire home/apt,225.0,5,"cleanliness, host, comfort"
+1189084138629072095,21516072,2024-06-28,Abbeyhill,Entire home/apt,254.0,2,"location, cleanliness, comfort, noise"
+1281190413934830098,46372634,2024-11-02,"Old Town, Princes Street and Leith Street",Entire home/apt,248.0,5,
+1315182230300840172,49697171,2024-12-19,New Town West,Entire home/apt,244.8,5,location
+1155677828338068807,807928632271742399,2024-05-13,Polwarth,Entire home/apt,197.0,5,"cleanliness, comfort"
+1126712077431553873,1972893,2024-04-03,"Old Town, Princes Street and Leith Street",Entire home/apt,335.0,7,location
+1300711963062638589,48932062,2024-11-29,Meadowbank and Abbeyhill North,Entire home/apt,116.67,5,
+1257950845475390886,23034484,2024-10-01,"Old Town, Princes Street and Leith Street",Entire home/apt,176.33,3,"location, comfort"
+1290521318996786819,1201537607067417897,2024-11-15,Stockbridge,Entire home/apt,237.0,4,
+1297777688229617233,1224485936296809383,2024-11-25,"Old Town, Princes Street and Leith Street",Private room,102.0,2,"cleanliness, noise"
+1188285892351418991,18872762,2024-06-27,Dalry and Fountainbridge,Private room,,2,
+1139061075247526564,6388039,2024-04-20,"Old Town, Princes Street and Leith Street",Entire home/apt,159.2,7,
+1192724665113533316,41470054,2024-07-03,Broughton North and Powderhall,Entire home/apt,175.0,7,comfort
+1314488885213766187,1151507644639252491,2024-12-18,"Old Town, Princes Street and Leith Street",Entire home/apt,262.0,4,"location, comfort"
+1197010423375892587,6830555,2024-07-09,Bruntsfield,Entire home/apt,175.88,1,host
+1163670075065281813,37990356,2024-05-24,Canonmills and New Town North,Entire home/apt,586.0,4,
+1203532596873000898,7963319,2024-07-18,Hillside and Calton Hill,Entire home/apt,176.0,6,"location, host, comfort"
+1120964056173518932,726544719617412317,2024-03-26,Dalry and Fountainbridge,Entire home/apt,233.75,1,
+1228889921009634019,612880044740019422,2024-08-22,"Old Town, Princes Street and Leith Street",Entire home/apt,624.0,1,"location, value"
+1186115144201005766,29631902,2024-06-24,"Ratho, Ingliston and Gogar",Entire home/apt,350.0,3,
+1174575314682327069,1127254216610082520,2024-06-08,Slateford and Chesser,Private room,161.0,7,
+1237669789505811041,18184398,2024-09-03,Bruntsfield,Entire home/apt,193.98,4,cleanliness
+1302102172251405734,619352679966189512,2024-12-01,Tollcross,Entire home/apt,179.0,2,location
+1207945212622072629,34299353,2024-07-24,Broughton South,Private room,,5,
+1106498450666094169,22653201,2024-03-06,Morningside,Entire home/apt,237.0,7,"cleanliness, host"
+1190490899284509533,33260163,2024-06-30,"Old Town, Princes Street and Leith Street",Entire home/apt,254.0,3,location
+1149134930558094354,1127418334302018666,2024-05-04,Merchiston and Greenhill,Entire home/apt,145.67,4,"location, comfort"
+1171608262792933017,25019709,2024-06-04,Joppa,Entire home/apt,270.0,3,
+1063698045273396157,614409291870555459,2024-01-07,"Old Town, Princes Street and Leith Street",Entire home/apt,211.0,1,"location, cleanliness"
+1226716540267299943,25717674,2024-08-19,Gorgie East,Entire home/apt,267.0,7,location
+1273144246597597671,572319171736452764,2024-10-22,"Old Town, Princes Street and Leith Street",Entire home/apt,177.0,6,"location, cleanliness"
+1130372223039076570,52129331,2024-04-08,Deans Village,Entire home/apt,327.0,7,host
+1226046906214800589,20398605,2024-08-18,"Inverleith, Goldenacre and Warriston",Private room,28.35,5,"host, comfort"
+1094904125819128128,619352679966189512,2024-02-19,Tollcross,Entire home/apt,179.0,7,"location, cleanliness"
+1310099531079973962,26081040,2024-12-12,New Town East and Gayfield,Entire home/apt,474.0,6,"location, host"
+1228194603757578379,52484958,2024-08-21,Dalry and Fountainbridge,Entire home/apt,210.0,3,
+1152776943948501960,1087386932752441733,2024-05-09,Portobello,Entire home/apt,133.2,1,comfort
+1230391445806474972,27597139,2024-08-24,Meadows and Southside,Entire home/apt,,4,"location, comfort"
+1149134732843818542,1588570,2024-05-04,"Old Town, Princes Street and Leith Street",Entire home/apt,288.2,7,comfort
+1175231168717211471,792127978507441875,2024-06-09,Comely Bank,Entire home/apt,248.5,1,location
+1262282672511393543,14073974,2024-10-07,Deans Village,Entire home/apt,606.25,4,"location, comfort"
+1156442264954779036,671556993720002854,2024-05-14,"Old Town, Princes Street and Leith Street",Entire home/apt,165.0,6,"location, cleanliness"
+1164452080667940898,6579179,2024-05-25,"Old Town, Princes Street and Leith Street",Entire home/apt,440.0,3,
+1089012877860055464,50772155,2024-02-11,New Town East and Gayfield,Entire home/apt,328.0,7,
+1236939549639506322,37001369,2024-09-02,Deans Village,Entire home/apt,223.33,1,"location, comfort"
+1122414865590145645,14890130,2024-03-28,Deans Village,Entire home/apt,582.0,6,"location, comfort"
+1110138463156601186,3472461,2024-03-11,Canonmills and New Town North,Entire home/apt,215.0,2,"location, cleanliness"
+1064470125733520361,12929512,2024-01-08,New Town East and Gayfield,Private room,124.0,2,"location, comfort"
+1286927666188953242,1187141075608521481,2024-11-10,Northfield and Piershill,Entire home/apt,,5,
+1264372882256540760,671556993720002854,2024-10-10,"Old Town, Princes Street and Leith Street",Entire home/apt,165.0,4,comfort
+1212916928785505886,18525872,2024-07-31,Restalrig (Loganlea) and Craigentinny West,Private room,,2,
+1244824083409564841,604893603605756979,2024-09-13,Comely Bank,Entire home/apt,237.4,2,"host, comfort"
+1229664140757353942,14482610,2024-08-23,New Town West,Private room,312.33,5,
+1287688164113426351,989627838543803027,2024-11-11,Shandon,Entire home/apt,148.0,5,"host, value"
+1097743263986309755,22096190,2024-02-23,"Old Town, Princes Street and Leith Street",Entire home/apt,305.0,7,
+1094133799903358358,7773306,2024-02-18,Canonmills and New Town North,Entire home/apt,142.0,1,
+1172416870534457579,20307532,2024-06-05,"Canongate, Southside and Dumbiedykes",Entire home/apt,205.8,3,comfort
+1147803053869339302,902590664769340531,2024-05-02,Boswall and Pilton,Entire home/apt,141.0,1,
+1307925028311579480,8640165,2024-12-09,Stockbridge,Private room,76.46,5,"host, comfort"
+1180412274247191168,727198719026940224,2024-06-16,Dalry and Fountainbridge,Private room,109.8,1,
+1244852318025397836,28438985,2024-09-13,Tollcross,Private room,94.0,6,location
+1279681577214014683,12480251,2024-10-31,New Town West,Entire home/apt,253.0,5,
+1127480800701257631,29208865,2024-04-04,Broughton South,Entire home/apt,232.43,2,location
+1272455878890476782,29208865,2024-10-21,Broughton South,Entire home/apt,232.43,3,"cleanliness, comfort"
+1128154726307034901,39713298,2024-04-05,Deans Village,Entire home/apt,169.0,4,"location, cleanliness, comfort, value, noise"
+1313769310968903057,993436939404029440,2024-12-17,Newington and Dalkeith Road,Entire home/apt,143.5,5,"host, comfort"
+1239801595958670929,21053333,2024-09-06,"Canongate, Southside and Dumbiedykes",Entire home/apt,232.6,5,"location, comfort"
+1220238343941928348,37311625,2024-08-10,Stenhouse and Saughton Mains,Private room,85.0,3,
+1181851152190249578,22653201,2024-06-18,Morningside,Entire home/apt,237.0,5,
+1147685328430073638,614880364255597076,2024-05-02,Deans Village,Private room,,7,
+1220891304277215392,668518338322393282,2024-08-11,Abbeyhill,Entire home/apt,209.65,6,"host, comfort"
+1215856078955441661,2477721,2024-08-04,Moredun and Craigour,Private room,,2,"location, host"
+1089821215673567550,1979357,2024-02-12,Polwarth,Entire home/apt,128.14,6,
+1083283507791994729,7471111,2024-02-03,Broughton South,Entire home/apt,161.0,2,
+1216631532123493486,1268676,2024-08-05,Blackhall,Entire home/apt,213.5,2,location
+1145556478129681214,39595565,2024-04-29,"Old Town, Princes Street and Leith Street",Entire home/apt,348.0,4,location
+1247062045611004563,54010950,2024-09-16,"Old Town, Princes Street and Leith Street",Entire home/apt,252.52,7,
+1091273708109218086,701463685928568644,2024-02-14,Bruntsfield,Entire home/apt,592.0,6,location
+1171647805840473144,6254777,2024-06-04,Deans Village,Private room,,3,host
+1200599963537644949,24965694,2024-07-14,Hillside and Calton Hill,Entire home/apt,146.5,2,
+1163724666635527979,27427564,2024-05-24,Polwarth,Entire home/apt,108.56,2,host
+1252067641841922931,14022231,2024-09-23,"Old Town, Princes Street and Leith Street",Entire home/apt,209.8,2,"location, noise"
+1183992047656195351,24734515,2024-06-21,Easter Road and Hawkhill Avenue,Entire home/apt,235.03,4,"location, comfort"
+1064374396336971698,33260521,2024-01-08,"Old Town, Princes Street and Leith Street",Entire home/apt,193.0,1,location
+1239123590108140753,40833212,2024-09-05,Dalry and Fountainbridge,Entire home/apt,235.5,2,location
+1060122423913927432,641145293219316993,2024-01-02,Stockbridge,Entire home/apt,274.0,3,"location, comfort, value, noise"
+1197036381721948616,7468293,2024-07-09,"Old Town, Princes Street and Leith Street",Entire home/apt,465.0,2,"location, noise"
+1118739531743396666,20313594,2024-03-23,Deans Village,Entire home/apt,436.0,7,"location, host"
+1210128127848383646,9005599,2024-07-27,"Old Town, Princes Street and Leith Street",Entire home/apt,219.5,6,host
+1175315553275502926,649742515600770064,2024-06-09,Northfield and Piershill,Private room,95.0,2,"location, cleanliness"
+1177485285096584223,12800479,2024-06-12,North Leith and Newhaven,Private room,141.5,2,"cleanliness, host"
+1183997829609032448,23127505,2024-06-21,Pilrig,Entire home/apt,196.73,7,
+1244881640282259878,52773259,2024-09-13,South Leith,Entire home/apt,197.5,6,
+1158634979748969918,50279281,2024-05-17,Tollcross,Entire home/apt,259.0,5,
+1200657928329878547,942755018751893281,2024-07-14,Gorgie West,Private room,,4,"cleanliness, host"
+1183957386456496124,21408166,2024-06-21,The Shore and Constitution Street,Entire home/apt,215.0,7,
+1215833879295781110,929527854560503182,2024-08-04,Fairmilehead,Entire home/apt,714.0,1,"cleanliness, host"
+1302208581705892806,1196422373670889152,2024-12-01,Broughton South,Entire home/apt,,3,
+1161548520609095419,604893603605756979,2024-05-21,Comely Bank,Entire home/apt,237.4,2,
+1287624469270883479,35283391,2024-11-11,Bonnington,Private room,,2,host
+1236189125718280600,8719385,2024-09-01,Canonmills and New Town North,Entire home/apt,262.33,2,"location, comfort"
+1166598505637016700,53660212,2024-05-28,Broughton North and Powderhall,Private room,,2,"location, cleanliness, host"
+1205694989504093657,1163127517127441993,2024-07-21,"Old Town, Princes Street and Leith Street",Entire home/apt,338.7,3,location
+1170881477914779694,902083377161406602,2024-06-03,"Craigleith, Orchard Brae and Crewe Toll",Entire home/apt,,1,
+1247774879586585218,22502394,2024-09-17,"Inverleith, Goldenacre and Warriston",Entire home/apt,660.5,3,"location, cleanliness, host"
+1089008686746371131,917262709902684951,2024-02-11,Comely Bank,Private room,,1,cleanliness
+1307945046361219924,10484746,2024-12-09,Tollcross,Entire home/apt,826.0,1,"cleanliness, comfort"
+1192655870210442382,665929509991942830,2024-07-03,Dalry and Fountainbridge,Entire home/apt,,6,"cleanliness, comfort"
+1236853888968119563,18513314,2024-09-02,Tollcross,Entire home/apt,256.5,6,
+1072445437411993946,35122952,2024-01-19,Dalry and Fountainbridge,Entire home/apt,163.6,3,
+1320234099771755059,657059830519824446,2024-12-26,Portobello,Entire home/apt,173.0,3,"location, cleanliness"
+1305099440572687537,49696116,2024-12-05,New Town West,Entire home/apt,216.0,1,"location, cleanliness, comfort, noise"
+1144851140237219688,11771321,2024-04-28,"Old Town, Princes Street and Leith Street",Entire home/apt,236.0,6,"location, cleanliness"
+1197800934372966052,3676452,2024-07-10,Abbeyhill,Entire home/apt,188.67,4,"location, host, comfort"
+1135463296745851347,33731959,2024-04-15,Stockbridge,Entire home/apt,243.0,6,"location, cleanliness, comfort"
+1091938910785503751,23544454,2024-02-15,"Old Town, Princes Street and Leith Street",Entire home/apt,294.5,2,
+1123159106989975336,35122952,2024-03-29,Dalry and Fountainbridge,Entire home/apt,163.6,6,
+1312334700547236032,1190918524635361151,2024-12-15,Morningside and Craighouse,Entire home/apt,,1,comfort
+1278993437467732169,711418432767353820,2024-10-30,Queensferry East,Entire home/apt,231.0,4,"location, cleanliness"
+1308639041901592758,31221864,2024-12-10,"Old Town, Princes Street and Leith Street",Private room,89.0,3,
+1235414583326760201,797863606287051002,2024-08-31,Broughton South,Entire home/apt,248.0,3,location
+1249168395739140311,836661161937201031,2024-09-19,Siverknowes and Davidson's Mains,Entire home/apt,134.67,3,location
+1155019087877086616,1520883,2024-05-12,"Old Town, Princes Street and Leith Street",Private room,76.5,1,"location, host"
+1152123165109566718,587724341892659809,2024-05-08,Easter Road and Hawkhill Avenue,Entire home/apt,264.0,2,comfort
+1296308821505332791,946848085692668811,2024-11-23,Balgreen and Roseburn,Private room,90.0,5,"location, comfort"
+1165880960870819382,20424050,2024-05-27,Leith (Albert Street),Entire home/apt,,3,"location, host"
+1151326988184491161,23121466,2024-05-07,Deans Village,Entire home/apt,350.0,4,"location, cleanliness, comfort, value"
+1247035979945794499,31752847,2024-09-16,"Old Town, Princes Street and Leith Street",Entire home/apt,458.0,7,"location, host, comfort, value"
+1160046162249057032,42704730,2024-05-19,Comely Bank,Entire home/apt,241.0,3,
+1250640826937862812,21488109,2024-09-21,Canonmills and New Town North,Entire home/apt,270.0,7,"location, host, comfort"
+1253536666290435613,25509704,2024-09-25,Dalry and Fountainbridge,Entire home/apt,259.0,6,"cleanliness, host"
+1231817923436390789,29124291,2024-08-26,Meadowbank and Abbeyhill North,Entire home/apt,220.0,1,comfort
+1169513523249219765,31729129,2024-06-01,Hillside and Calton Hill,Entire home/apt,1292.0,3,
+1253521804282959452,25419247,2024-09-25,Dalry and Fountainbridge,Entire home/apt,205.5,2,"location, host"
+1178146406021906958,39394094,2024-06-13,New Town West,Private room,129.0,4,"location, host, comfort, value"
+1307258626497949251,602722129155259078,2024-12-08,Stockbridge,Entire home/apt,170.2,6,"location, value"
+1262935982374916747,36129272,2024-10-08,New Town West,Entire home/apt,179.0,3,
+1175961165765968996,6050236,2024-06-10,Tollcross,Entire home/apt,,5,location
+1215188157226822493,776810337457200146,2024-08-03,South Leith,Private room,101.0,7,location
+1160749694148412034,1140605007783499045,2024-05-20,Morningside,Private room,197.5,2,cleanliness
+1301371046288924304,20417573,2024-11-30,"Old Town, Princes Street and Leith Street",Entire home/apt,216.5,7,"location, cleanliness, host"
+1239838351784622198,1214269320684068660,2024-09-06,"Old Town, Princes Street and Leith Street",Entire home/apt,260.0,1,"location, cleanliness, comfort"
+1070181697480160328,19635771,2024-01-16,"Old Town, Princes Street and Leith Street",Entire home/apt,323.0,4,location
+1217352339688540728,668493502925686723,2024-08-06,Balgreen and Roseburn,Private room,83.0,3,
+1204986804989106110,20845559,2024-07-20,"Old Town, Princes Street and Leith Street",Entire home/apt,225.0,6,
+1126055171583945163,28301996,2024-04-02,Deans Village,Private room,94.0,7,
+1207935266475048147,35272627,2024-07-24,New Town West,Entire home/apt,308.0,6,location
+1253559549195232838,1209396014538228475,2024-09-25,"Ratho, Ingliston and Gogar",Entire home/apt,296.0,2,"cleanliness, noise"
+1171653644179941340,686974938443627804,2024-06-04,Deans Village,Entire home/apt,347.0,6,"location, host"
+1142702389572210517,48710194,2024-04-25,"Old Town, Princes Street and Leith Street",Entire home/apt,210.0,6,"location, host"
+1175239776281673416,822829,2024-06-09,"Old Town, Princes Street and Leith Street",Entire home/apt,448.0,6,
+1107885187284193976,17871194,2024-03-08,Tollcross,Entire home/apt,309.0,5,host
+1102055935910984805,50718355,2024-02-29,New Town West,Entire home/apt,630.0,7,"location, comfort, noise"
+1219456887967289758,1116696437607612315,2024-08-09,"Old Town, Princes Street and Leith Street",Entire home/apt,575.0,3,"location, host"
+1181110014006303726,715131262214705111,2024-06-17,Hillside and Calton Hill,Entire home/apt,349.1,4,
+1228209157291734425,26951127,2024-08-21,South Leith,Private room,,5,
+1220265141825474353,20307532,2024-08-10,"Canongate, Southside and Dumbiedykes",Entire home/apt,205.8,6,"cleanliness, host, comfort"
+1069476927012881328,21823450,2024-01-15,New Town West,Entire home/apt,,2,
+1142004471018631032,4852525,2024-04-24,"Old Town, Princes Street and Leith Street",Entire home/apt,184.05,4,location
+1279719728260623841,35160110,2024-10-31,Murrayburn and Wester Hailes North,Private room,69.0,3,host
+1251350797358820674,25103460,2024-09-22,Blackhall,Entire home/apt,517.75,1,
+1115203860870286184,606465882768200828,2024-03-18,Meadows and Southside,Entire home/apt,199.0,5,"location, host"
+1186176745608309379,53512530,2024-06-24,"Ratho, Ingliston and Gogar",Entire home/apt,139.0,6,
+1187646604657163094,5690874,2024-06-26,"Old Town, Princes Street and Leith Street",Entire home/apt,347.0,7,
+1168082594492414342,723156325404641925,2024-05-30,Corstorphine South,Private room,100.0,4,"cleanliness, host, comfort"
+1059384559110676805,875825487621755404,2024-01-01,Deans Village,Entire home/apt,222.5,1,"location, cleanliness, host, comfort"
+1173787975931416457,13822029,2024-06-07,"Canongate, Southside and Dumbiedykes",Entire home/apt,272.58,5,"location, comfort, value"
+1248456735216837896,775515519502565124,2024-09-18,Stockbridge,Entire home/apt,155.0,5,
+1242671942251559132,27096689,2024-09-10,Boswall and Pilton,Private room,122.5,3,
+1236223754885865562,902590664769340531,2024-09-01,Boswall and Pilton,Entire home/apt,141.0,4,"location, cleanliness, comfort"
+1096283031012796110,14354240,2024-02-21,"Old Town, Princes Street and Leith Street",Entire home/apt,213.5,5,
+1252893700560092890,639079,2024-09-24,"Old Town, Princes Street and Leith Street",Entire home/apt,,1,"location, host"
+1297772221020830090,18957225,2024-11-25,Deans Village,Entire home/apt,256.0,3,"location, cleanliness, comfort"
+1136135722665612286,19948027,2024-04-16,Stockbridge,Entire home/apt,421.5,5,
+1229616569125723518,22388981,2024-08-23,Easter Road and Hawkhill Avenue,Private room,,1,
+1175225753296669082,13956485,2024-06-09,Corstorphine,Entire home/apt,160.0,4,value
+1104291085145876574,53290251,2024-03-03,Hillside and Calton Hill,Entire home/apt,280.0,4,"location, host"
+1158661638581654834,5984473,2024-05-17,Hillside and Calton Hill,Entire home/apt,208.0,6,"location, host, comfort"
+1274580254212562699,1197770820362088767,2024-10-24,Restalrig and Lochend,Entire home/apt,219.0,2,"cleanliness, comfort"
+1099951342870132852,687008967965052116,2024-02-26,Dalry and Fountainbridge,Private room,102.25,4,"location, comfort"
+1210784145724133169,27402466,2024-07-28,Tollcross,Entire home/apt,258.0,3,comfort
+1255766214597612061,25898322,2024-09-28,Willowbrae and Duddingston Village,Entire home/apt,115.0,7,cleanliness
+1260065361052694178,14686846,2024-10-04,Balgreen and Roseburn,Private room,101.0,6,"location, host"
+1280390549469368875,7636355,2024-11-01,Tollcross,Entire home/apt,374.0,1,cleanliness
+1215117139980204781,3230067,2024-08-03,Great Junction Street,Private room,,1,"location, host"
+1144093551146985228,7884955,2024-04-27,Tollcross,Entire home/apt,381.67,2,
+1157833991767877965,860170,2024-05-16,"Old Town, Princes Street and Leith Street",Entire home/apt,292.5,6,"location, host"
+1170226886231092089,37163273,2024-06-02,Broughton South,Entire home/apt,,1,"cleanliness, comfort"
+1126033751542570606,946154773164083630,2024-04-02,Canonmills and New Town North,Entire home/apt,106.21,6,"location, host"
+1065121163393560923,6102220,2024-01-09,New Town West,Entire home/apt,193.5,2,comfort
+1224592294470630756,52968816,2024-08-16,Polwarth,Entire home/apt,133.5,4,
+1187618380166655809,20464890,2024-06-26,Dalry and Fountainbridge,Entire home/apt,168.67,3,location
+1313070148682191813,804800559712382487,2024-12-16,"Old Town, Princes Street and Leith Street",Entire home/apt,287.0,3,location
+1276836459265320057,53411406,2024-10-27,Broughton South,Private room,,3,
+1157927534656032746,33697169,2024-05-16,Tollcross,Entire home/apt,204.23,6,"location, cleanliness, host, comfort"
+1252828762700097558,33325723,2024-09-24,Joppa,Private room,100.0,2,"location, cleanliness"
+1219465726256842690,33907668,2024-08-09,Granton and Royston Mains,Private room,107.0,2,
+1063732457983178959,53106905,2024-01-07,"Old Town, Princes Street and Leith Street",Entire home/apt,303.0,6,"location, host, value"
+1273913350811645407,659911405681986543,2024-10-23,Cramond,Entire home/apt,140.0,1,"location, cleanliness, comfort"
+1280428026444789443,30554919,2024-11-01,Deans Village,Entire home/apt,,1,location
+1154291079393427772,40082914,2024-05-11,Great Junction Street,Entire home/apt,269.0,4,cleanliness
+1209362600091559887,919450216112985303,2024-07-26,Broughton South,Entire home/apt,469.67,7,
+1231130148073135812,26799112,2024-08-25,Queensferry East,Entire home/apt,204.63,4,
+1180351431636562018,1081098056766853363,2024-06-16,Dalry and Fountainbridge,Entire home/apt,,4,
+1134714607431981723,13959778,2024-04-14,"Old Town, Princes Street and Leith Street",Entire home/apt,298.0,6,location
+1218715709275150148,1069404068016711769,2024-08-08,Meadowbank and Abbeyhill North,Entire home/apt,195.0,2,cleanliness
+1263676618385521987,21823450,2024-10-09,New Town West,Entire home/apt,,1,"location, cleanliness, comfort"
+1175986454297079765,29208865,2024-06-10,Broughton South,Entire home/apt,232.43,7,"location, cleanliness"
+1186833434654785085,24288,2024-06-25,"Canongate, Southside and Dumbiedykes",Entire home/apt,182.0,7,
+1094890416106172275,30921806,2024-02-19,"Old Town, Princes Street and Leith Street",Entire home/apt,227.0,1,"location, host, comfort"
+1175258317519592584,637436644576045005,2024-06-09,Gilmerton South and the Murrays,Private room,101.0,2,
+1245527396424539275,20161489,2024-09-14,Dalry and Fountainbridge,Private room,70.0,1,
+1260749648117523270,1187575945246546855,2024-10-05,South Leith,Private room,95.0,5,"cleanliness, comfort"
+1174530023095638449,885533087545109760,2024-06-08,"Canongate, Southside and Dumbiedykes",Entire home/apt,267.0,2,
+1176051293229424638,15819571,2024-06-10,Tollcross,Entire home/apt,,6,"location, cleanliness"
+1264436999419989634,29308864,2024-10-10,Merchiston and Greenhill,Entire home/apt,280.15,2,"location, host"
+1193433347158174361,6367630,2024-07-04,Deans Village,Entire home/apt,667.0,1,host
+1238389738687670083,5559720,2024-09-04,Broughton North and Powderhall,Entire home/apt,172.0,1,
+1060132860064514426,561241909059865692,2024-01-02,Hillside and Calton Hill,Entire home/apt,336.0,7,"location, cleanliness, host, comfort"
+1260861868794988402,847960460062491538,2024-10-05,Granton South and Wardieburn,Private room,79.0,3,"cleanliness, comfort"
+1176713498093178928,36668330,2024-06-11,"Old Town, Princes Street and Leith Street",Entire home/apt,195.0,6,"location, host"
+1194802441429037975,1157097062358883718,2024-07-06,Gorgie West,Entire home/apt,,2,
+1161497398470127819,1147901961992151339,2024-05-21,Marchmont East and Sciennes,Entire home/apt,166.0,4,
+1282620036822204540,36961567,2024-11-04,Prestonfield,Entire home/apt,216.5,1,
+1152802737731321071,909476558401852990,2024-05-09,West Pilton,Private room,148.0,3,
+1134735631370916667,1520883,2024-04-14,"Old Town, Princes Street and Leith Street",Private room,76.5,4,"cleanliness, host"
+1232601530616606931,39840898,2024-08-27,Tollcross,Entire home/apt,158.33,1,"location, host"
+1239782416879017213,643278200715023230,2024-09-06,Drylaw,Entire home/apt,435.0,4,"location, cleanliness"
+1099990439834140600,638489147008763045,2024-02-26,North Leith and Newhaven,Entire home/apt,200.0,1,"location, cleanliness"
+1152836023195713518,684924350818410541,2024-05-09,Dalry and Fountainbridge,Private room,150.0,3,"location, host, comfort"
+1289859438989117378,18946618,2024-11-14,Abbeyhill,Entire home/apt,245.0,5,
+1147055466839020558,36757823,2024-05-01,"Old Town, Princes Street and Leith Street",Entire home/apt,185.0,3,host
+1199173802611559922,34668877,2024-07-12,"Old Town, Princes Street and Leith Street",Hotel room,29.0,5,
+1266649850938402364,8915919,2024-10-13,Balgreen and Roseburn,Private room,116.0,6,
+1215100613873619586,12121026,2024-08-03,Canonmills and New Town North,Entire home/apt,283.0,1,location
+1149144471839923699,700539157077724751,2024-05-04,Restalrig (Loganlea) and Craigentinny West,Private room,85.0,3,
+1094170659928193871,623624862553881631,2024-02-18,"Old Town, Princes Street and Leith Street",Entire home/apt,238.0,3,"location, noise"
+1157842907055341450,926147568510001516,2024-05-16,Meadows and Southside,Private room,95.0,1,
+1257167215749697972,30504184,2024-09-30,"Old Town, Princes Street and Leith Street",Entire home/apt,265.5,6,
+1216598261600399300,11155149,2024-08-05,Hillside and Calton Hill,Entire home/apt,308.5,3,host
+1247815481764905802,49601948,2024-09-17,Meadows and Southside,Entire home/apt,142.0,3,
+1153488480242979170,14225280,2024-05-10,Tollcross,Entire home/apt,382.0,4,
+1124582079160879052,14527169,2024-03-31,Deans Village,Entire home/apt,337.7,5,
+1291943856592927202,9672658,2024-11-17,Tollcross,Entire home/apt,212.67,3,host
+1140524300493074267,233839,2024-04-22,Drylaw,Private room,55.0,3,
+1199179969637789297,28301996,2024-07-12,Deans Village,Private room,94.0,4,"location, comfort"
+1186186585619485165,27099769,2024-06-24,Polwarth,Entire home/apt,154.5,7,"location, cleanliness, host"
+1091909296120667014,3889668,2024-02-15,"Old Town, Princes Street and Leith Street",Entire home/apt,154.0,1,"location, host"
+1222410079552141272,14285471,2024-08-13,Moredun and Craigour,Private room,130.0,4,
+1170963076680346885,20398605,2024-06-03,"Inverleith, Goldenacre and Warriston",Private room,28.35,2,
+1112268996831102500,29588911,2024-03-14,Tollcross,Entire home/apt,239.67,7,"location, value"
+1210755137121021452,24221310,2024-07-28,Broughton South,Entire home/apt,160.0,3,
+1159356945568723484,36130226,2024-05-18,Meadowbank and Abbeyhill North,Entire home/apt,245.5,4,"location, cleanliness, comfort"
+1292026149335062602,3399241,2024-11-17,"Old Town, Princes Street and Leith Street",Entire home/apt,327.17,1,location
+1296322442185058536,16128096,2024-11-23,Gorgie East,Entire home/apt,159.0,2,"location, comfort"
+1222345663626762735,587627737520253097,2024-08-13,New Town West,Private room,147.5,3,host
+1311520725419833852,911386830670694782,2024-12-14,Deans Village,Entire home/apt,386.0,2,
+1236119818485336594,50212950,2024-09-01,Hillside and Calton Hill,Private room,110.0,3,"host, comfort"
+1062189289861411314,724629061687776766,2024-01-05,North Leith and Newhaven,Entire home/apt,288.33,5,comfort
+1265827169285620128,660127636820759686,2024-10-12,Easter Road and Hawkhill Avenue,Private room,128.9,5,cleanliness
+1269544412926738287,731700698592488769,2024-10-17,"Old Town, Princes Street and Leith Street",Entire home/apt,255.5,1,location
+1168042216094228775,652114383033730364,2024-05-30,"Blackford, West Mains and Mayfield Road",Entire home/apt,835.0,1,
+1156476289732304237,25778016,2024-05-14,Abbeyhill,Private room,89.0,7,"host, comfort"
+1165902907667630225,44031928,2024-05-27,Meadows and Southside,Entire home/apt,457.3,6,"location, cleanliness, comfort"
+1272345957208845916,31752847,2024-10-21,"Old Town, Princes Street and Leith Street",Entire home/apt,458.0,7,"cleanliness, host, comfort"
+1173882678694435497,43400273,2024-06-07,Deans Village,Entire home/apt,367.5,2,"location, host"
+1166600942067881482,21515738,2024-05-28,Leith (Albert Street),Entire home/apt,166.5,4,"location, cleanliness, host, comfort"
+1085495968167570891,1005012286312076614,2024-02-06,Broughton South,Private room,100.0,7,"value, noise"
+1167284797060870870,856280995150222587,2024-05-29,The Shore and Constitution Street,Private room,115.5,6,"location, host"
+1166586021343204124,1676884,2024-05-28,"Canongate, Southside and Dumbiedykes",Entire home/apt,363.67,4,
+1224578948732772824,902590664769340531,2024-08-16,Boswall and Pilton,Entire home/apt,141.0,6,
+1174533180032223986,33907668,2024-06-08,Granton and Royston Mains,Private room,107.0,7,host
+1312331680152432217,1008682885056312070,2024-12-15,Tollcross,Entire home/apt,310.0,2,"cleanliness, comfort"
+1144804798623436737,673055504496120780,2024-04-28,Portobello,Private room,144.0,1,
+1139742977770077693,709972550895132874,2024-04-21,Dalry and Fountainbridge,Entire home/apt,141.33,7,
+1223171731633202586,49845360,2024-08-14,Tollcross,Entire home/apt,212.0,5,
+1304355888357984781,21123315,2024-12-04,"Old Town, Princes Street and Leith Street",Entire home/apt,271.5,2,location
+1212935504282879091,23051893,2024-07-31,"Old Town, Princes Street and Leith Street",Entire home/apt,251.0,5,"location, cleanliness, host"
+1155714461122339935,13273495,2024-05-13,Bruntsfield,Entire home/apt,130.0,5,location
+1263758252084044412,655051069258017845,2024-10-09,Great Junction Street,Entire home/apt,215.0,4,"location, comfort"
+1188340018777624657,40281269,2024-06-27,Tollcross,Entire home/apt,150.0,6,
+1187604203249906554,4362294,2024-06-26,New Town East and Gayfield,Private room,150.0,4,"location, comfort"
+1253523975586804761,715131262214705111,2024-09-25,Hillside and Calton Hill,Entire home/apt,349.1,1,"cleanliness, host"
+1147797754616744198,6299377,2024-05-02,Shandon,Entire home/apt,209.0,6,
+1210777620737552549,43318748,2024-07-28,Craigmillar,Entire home/apt,201.5,2,"location, host"
+1180415813268149281,14386579,2024-06-16,Muirhouse,Private room,80.0,4,
+1094147639208415123,686151114234998886,2024-02-18,Granton West and Salvesen,Entire home/apt,185.0,5,cleanliness
+1141274156483218886,53232594,2024-04-23,"Old Town, Princes Street and Leith Street",Entire home/apt,,5,
+1247742798880406319,50237122,2024-09-17,Bonnington,Entire home/apt,144.5,4,
+1253529829004541538,791350784234451677,2024-09-25,"Old Town, Princes Street and Leith Street",Entire home/apt,251.1,3,
+1092712566593271782,11547923,2024-02-16,Tollcross,Entire home/apt,187.2,4,"location, cleanliness, host"
+1273840757229759530,552094998753204243,2024-10-23,Marchmont East and Sciennes,Entire home/apt,288.0,7,
+1196969056479963700,33018301,2024-07-09,Merchiston and Greenhill,Entire home/apt,243.0,5,"location, host, comfort"
+1322446146851561350,14847373,2024-12-29,Tollcross,Entire home/apt,310.0,4,"location, cleanliness, host"
+1139810198718365370,921785799984002100,2024-04-21,Balgreen and Roseburn,Entire home/apt,251.0,6,"location, host"
+1170210590584344416,8640165,2024-06-02,Stockbridge,Private room,76.46,2,
+1310876034835769998,1262423593451339616,2024-12-13,Deans Village,Entire home/apt,533.33,6,"location, host"
+1215885614119433115,30013964,2024-08-04,Tollcross,Entire home/apt,282.5,6,"location, value"
+1244883100424070596,659186228895244766,2024-09-13,Corstorphine,Entire home/apt,209.0,6,"location, cleanliness"
+1261582162089604600,691167828284648875,2024-10-06,Dalry and Fountainbridge,Entire home/apt,180.5,3,location
+1221644627950053843,52968816,2024-08-12,Polwarth,Entire home/apt,133.5,4,"location, comfort"
+1253610847716937128,4742940,2024-09-25,Canonmills and New Town North,Entire home/apt,,2,"location, cleanliness, host, comfort"
+1251355288223548959,24073397,2024-09-22,"Old Town, Princes Street and Leith Street",Entire home/apt,355.0,4,location
+1246308527109858911,744689472526513835,2024-09-15,"Old Town, Princes Street and Leith Street",Entire home/apt,192.5,3,"location, noise"
+1291997806316039463,25940376,2024-11-17,Tollcross,Private room,179.0,1,"cleanliness, comfort"
+1251387599835386314,5603660,2024-09-22,New Town West,Entire home/apt,975.0,3,location
+1266627373466024989,52773259,2024-10-13,South Leith,Entire home/apt,197.5,2,"location, cleanliness"
+1180402890439378018,1104316828130717222,2024-06-16,"Blackford, West Mains and Mayfield Road",Private room,88.67,1,"cleanliness, comfort"
+1249259014195707340,21053333,2024-09-19,"Canongate, Southside and Dumbiedykes",Entire home/apt,232.6,3,
+1142662368134017101,29447698,2024-04-25,Tollcross,Entire home/apt,198.0,3,"location, host"
+1278993003368748621,11771321,2024-10-30,"Old Town, Princes Street and Leith Street",Entire home/apt,236.0,4,"host, comfort"
+1260039432255633216,38447947,2024-10-04,Merchiston and Greenhill,Entire home/apt,159.0,4,
+1257125701811636990,45750693,2024-09-30,"Old Town, Princes Street and Leith Street",Entire home/apt,,3,"location, host"
+1105001604447396405,7641272,2024-03-04,Canonmills and New Town North,Private room,122.0,5,"location, cleanliness, comfort"
+1204244298822834080,51315889,2024-07-19,Bruntsfield,Entire home/apt,204.5,4,"cleanliness, comfort, value"
+1300020345424908522,15420,2024-11-28,"Old Town, Princes Street and Leith Street",Entire home/apt,197.5,2,comfort
+1190507169444687925,990645757587400864,2024-06-30,Canonmills and New Town North,Entire home/apt,541.5,4,"location, comfort"
+1297765798227331917,1612493,2024-11-25,Liberton West and Braid Hills,Private room,101.0,1,"host, comfort"
+1185472551372767996,53187842,2024-06-23,Hillside and Calton Hill,Entire home/apt,461.5,3,cleanliness
+1283266141887662354,1237515801714951818,2024-11-05,"Old Town, Princes Street and Leith Street",Private room,110.0,2,comfort
+1149905324357813193,53920761,2024-05-05,Marchmont West,Entire home/apt,436.25,2,"comfort, noise"
+1160785450111832048,14348716,2024-05-20,"Old Town, Princes Street and Leith Street",Entire home/apt,305.0,5,"location, host"
+1093401142720470665,15656510,2024-02-17,Blackhall,Entire home/apt,135.0,5,"location, host"
+1188272117773464883,34299353,2024-06-27,Broughton South,Private room,,6,
+1140475671226184598,37285156,2024-04-22,The Calders,Entire home/apt,192.0,7,
+1219511430537540037,1140605007783499045,2024-08-09,Morningside,Private room,197.5,4,
+1218026999350248803,10534615,2024-08-07,Broughton North and Powderhall,Entire home/apt,215.0,2,host
+1104260119471581999,53104304,2024-03-03,"Canongate, Southside and Dumbiedykes",Entire home/apt,,6,
+1102863463717378567,40749866,2024-03-01,"Old Town, Princes Street and Leith Street",Entire home/apt,184.0,4,location
+1150610478487952391,7636355,2024-05-06,Tollcross,Entire home/apt,374.0,6,"location, cleanliness"
+1220997943171059876,6692998,2024-08-11,Stockbridge,Entire home/apt,271.0,7,comfort
+1297115665260657447,688225043770440691,2024-11-24,Easter Road and Hawkhill Avenue,Private room,,6,
+1253546356568203242,39683874,2024-09-25,"Canongate, Southside and Dumbiedykes",Entire home/apt,285.0,5,
+1127505361113604820,50615501,2024-04-04,Deans Village,Entire home/apt,132.0,5,cleanliness
+1280413890091524449,26344264,2024-11-01,Bruntsfield,Entire home/apt,204.75,5,location
+1148409142757911201,667166106433413204,2024-05-03,Fernieside and Moredun South,Private room,92.0,4,cleanliness
+1307179937244981036,26404824,2024-12-08,"Canongate, Southside and Dumbiedykes",Entire home/apt,184.0,1,
+1196256265135098606,2462829,2024-07-08,"Old Town, Princes Street and Leith Street",Entire home/apt,285.5,4,"location, comfort"
+1202845295952548480,21759337,2024-07-17,"Old Town, Princes Street and Leith Street",Entire home/apt,331.0,5,host
+1093430714983000165,46469860,2024-02-17,Stockbridge,Entire home/apt,235.0,4,"location, cleanliness"
+1128952408054292844,683092634224107404,2024-04-06,"Old Town, Princes Street and Leith Street",Private room,180.0,2,"location, cleanliness"
+1234674960498628221,5028704,2024-08-30,Deans Village,Private room,,3,"location, cleanliness, comfort"
+1170966356660979300,641145293219316993,2024-06-03,Stockbridge,Entire home/apt,274.0,3,
+1249907976492820916,940507228997457061,2024-09-20,Gorgie East,Entire home/apt,235.0,3,host
+1237639431520841316,690473325051119869,2024-09-03,Deans Village,Entire home/apt,252.0,3,
+1200621312223759353,551987379807893881,2024-07-14,"Blackford, West Mains and Mayfield Road",Entire home/apt,289.5,6,"location, cleanliness"
+1281083432730509381,49432983,2024-11-02,New Town West,Entire home/apt,424.0,5,
+1088330091564783668,21575317,2024-02-10,Morningside,Private room,148.0,6,
+1231046104340095838,23719603,2024-08-25,Meadows and Southside,Entire home/apt,211.0,2,"host, comfort"
+1186189131705043097,3755672,2024-06-24,"Old Town, Princes Street and Leith Street",Entire home/apt,227.5,7,cleanliness
+1166563268582647081,851144486053846445,2024-05-28,New Town East and Gayfield,Entire home/apt,290.5,5,location
+1173884900643283343,564866409990936961,2024-06-07,Canonmills and New Town North,Entire home/apt,397.18,2,"location, host"
+1315196475306675041,21123315,2024-12-19,"Old Town, Princes Street and Leith Street",Entire home/apt,271.5,7,"location, host"
+1170203934960574820,681591289303376415,2024-06-02,Hillside and Calton Hill,Entire home/apt,207.0,2,"location, host, comfort"
