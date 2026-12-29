@@ -1,0 +1,15 @@
+$ hdfs dfs -ls /user/dua/airbnb
+Found 6 items
+drwxr-xr-x   - macbookpro2017 supergroup          0 2026-12-29 15:42 /user/dua/airbnb/compare
+drwxr-xr-x   - macbookpro2017 supergroup          0 2026-12-29 15:40 /user/dua/airbnb/listing_sentiment
+drwxr-xr-x   - macbookpro2017 supergroup          0 2026-12-29 15:45 /user/dua/airbnb/models
+drwx------   - macbookpro2017 supergroup          0 2026-12-29 15:26 /user/dua/airbnb/raw
+drwxr-xr-x   - macbookpro2017 supergroup          0 2026-12-29 15:40 /user/dua/airbnb/reviews_scored
+drwxr-xr-x   - macbookpro2017 supergroup          0 2026-12-29 15:45 /user/dua/airbnb/stream
+
+$ HADOOP_USER_NAME=guest hdfs dfs -ls /user/dua/airbnb/raw
+ls: Permission denied: user=guest, access=READ_EXECUTE, inode="/user/dua/airbnb/raw":macbookpro2017:supergroup:drwx------
+
+Why this is not real security: with simple authentication, HDFS believes whatever
+user name the client sends. Anyone could set HADOOP_USER_NAME to the owner's name.
+Real protection needs Kerberos.
