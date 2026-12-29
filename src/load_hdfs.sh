@@ -1,4 +1,5 @@
 #!/bin/bash
+# Part code: 12
 # Step 1.5: put the prepared files in HDFS and show the main HDFS commands.
 source "$(dirname "$0")/../config/env.sh"
 cd "$PROJECT_DIR" || exit 1

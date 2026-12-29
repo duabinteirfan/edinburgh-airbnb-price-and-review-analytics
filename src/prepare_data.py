@@ -1,3 +1,4 @@
+# Part code: 12
 """Keep the approved columns, drop personal data, add simulated columns.
 
 Input : data/raw/listings.csv.gz, data/raw/reviews.csv.gz

@@ -1,3 +1,4 @@
+# Part code: 12
 """Steps 7.2 to 7.5 and 7.8 as a web dashboard: writes site/index.html (one file, no server needed).
 
 The page holds totals and listings without ids. Simulated money is labelled on every chart.

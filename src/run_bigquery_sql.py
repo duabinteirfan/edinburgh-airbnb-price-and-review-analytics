@@ -1,3 +1,4 @@
+# Part code: 12
 """Steps 3.8 to 3.10: run sql/bigquery_queries.sql and save each result with its job ID.
 
   python src/run_bigquery_sql.py [first day of the month, default 2018-03-01]

@@ -1,3 +1,4 @@
+# Part code: 12
 """Part 3: clean the review sheets and load them to BigQuery so that a rerun is safe.
 
   python src/bigquery_etl.py --dry-run     build and check the tables; no Google account needed

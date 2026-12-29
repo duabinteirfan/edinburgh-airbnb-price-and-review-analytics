@@ -1,3 +1,4 @@
+-- Part code: 12
 -- BigQuery SQL for Part 3.
 -- Run it with: python src/run_bigquery_sql.py   (results: docs/bigquery_query_output.txt). The taxi queries cover the topics named in the
 -- brief (basics, location and fare, windows and anomalies). The lab manual's own queries 1-10

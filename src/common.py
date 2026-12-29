@@ -1,3 +1,4 @@
+# Part code: 12
 """Settings shared by every script and notebook in this project."""
 import os
 from pathlib import Path

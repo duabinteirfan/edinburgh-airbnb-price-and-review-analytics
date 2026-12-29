@@ -1,3 +1,4 @@
+# Part code: 12
 """Steps 5.2 to 5.5: read the review stream, total it by time, store it and predict prices.
 
 Modes:

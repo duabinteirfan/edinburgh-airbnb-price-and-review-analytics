@@ -1,3 +1,4 @@
+# Part code: 12
 """Fourteen data quality rules (step 6.1).
 
 Twelve are SQL conditions that are true for a row that BREAKS the rule. The other

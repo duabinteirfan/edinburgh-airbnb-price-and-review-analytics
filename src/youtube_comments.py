@@ -1,3 +1,4 @@
+# Part code: 12
 """Step 7.7: dated snapshots of an Edinburgh travel channel, scored with TextBlob.
 
   export YOUTUBE_API_KEY=...            (never written to a file in this repository)

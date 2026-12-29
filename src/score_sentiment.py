@@ -1,3 +1,4 @@
+# Part code: 12
 """Score every review with TextBlob and summarise sentiment per listing.
 
 TextBlob reads English only: it gives other languages a score near 0, which

@@ -1,4 +1,5 @@
 #!/bin/bash
+# Part code: 12
 # Step 5.1: copy the CSV files one at a time into the HDFS folder the stream watches.
 # Usage: src/stream_copy.sh [first] [last] [seconds between files]
 source "$(dirname "$0")/../config/env.sh"

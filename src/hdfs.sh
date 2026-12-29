@@ -1,4 +1,5 @@
 #!/bin/bash
+# Part code: 12
 # Start, stop or check HDFS.  Usage: src/hdfs.sh start|stop|status
 source "$(dirname "$0")/../config/env.sh"
 case "$1" in

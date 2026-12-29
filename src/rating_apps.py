@@ -1,3 +1,4 @@
+# Part code: 12
 """Step 4.8: a small web page for each rating model, with an input log and error handling.
 
 Usage: python src/rating_apps.py logistic   (http://localhost:7871)

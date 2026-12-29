@@ -1,4 +1,5 @@
 #!/bin/bash
+# Part code: 12
 # Step 6.5: only the owner may open the raw data. Test it as another user, "guest".
 source "$(dirname "$0")/../config/env.sh"
 D=/user/dua/airbnb/raw

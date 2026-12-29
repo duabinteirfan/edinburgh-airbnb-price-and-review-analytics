@@ -1,3 +1,4 @@
+# Part code: 12
 """Step 7.8: compare a reader's labels for 20 comments with TextBlob's labels.
 
   python src/check_sentiment_labels.py claude_label     (or my_label, once it is filled in)

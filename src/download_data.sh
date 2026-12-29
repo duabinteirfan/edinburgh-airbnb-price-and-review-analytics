@@ -1,4 +1,5 @@
 #!/bin/bash
+# Part code: 12
 # Download the Edinburgh files from Inside Airbnb (CC BY 4.0) into data/raw.
 SNAPSHOT=2026-09-19
 BASE=https://data.insideairbnb.com/united-kingdom/scotland/edinburgh/$SNAPSHOT

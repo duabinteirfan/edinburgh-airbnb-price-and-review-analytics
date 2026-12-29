@@ -1,3 +1,4 @@
+# Part code: 12
 """One Excel workbook for Power BI Online: a small star schema, every sheet a named table."""
 import pandas as pd
 from openpyxl.utils import get_column_letter

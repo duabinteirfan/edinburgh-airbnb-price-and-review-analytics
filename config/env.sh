@@ -1,3 +1,4 @@
+# Part code: 12
 # Source this file before running anything:  source config/env.sh
 # BDA_HOME holds Java 11 and Hadoop 3.4.1 (only read, never changed).
 # AIRBNB_VENV is this project's own Python environment.

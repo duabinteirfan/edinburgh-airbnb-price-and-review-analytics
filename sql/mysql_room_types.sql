@@ -1,3 +1,4 @@
+-- Part code: 12
 -- Step 7.1: a small lookup table for the MySQL source in Power BI.
 CREATE DATABASE IF NOT EXISTS airbnb;
 USE airbnb;
