@@ -1,0 +1,10 @@
+model,split,accuracy,f1,recall_high,recall_normal,auc
+always High,test,0.653,,1.0,0.0,0.5
+logistic,train,0.743,0.74,0.823,0.61,0.797
+logistic,test,0.718,0.716,0.794,0.574,0.749
+"logistic, no superhost",train,0.68,0.658,0.86,0.378,0.71
+"logistic, no superhost",test,0.64,0.623,0.799,0.339,0.622
+random forest,train,0.704,0.664,0.94,0.309,0.781
+random forest,test,0.69,0.648,0.914,0.267,0.747
+"random forest, no superhost",train,0.627,0.485,1.0,0.003,0.678
+"random forest, no superhost",test,0.653,0.516,1.0,0.0,0.605

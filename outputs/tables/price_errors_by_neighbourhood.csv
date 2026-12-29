@@ -1,0 +1,47 @@
+neighbourhood,listings,median_price,mae,median_pct_error,bias,r2,gain_over_baseline
+Granton and Royston Mains,33.0,189.0,39.64,12.67,-1.45,0.52,11.33
+Boswall and Pilton,33.0,136.0,32.44,13.65,0.15,0.36,30.42
+Gilmerton South and the Murrays,46.0,133.0,31.76,13.7,-5.07,0.74,38.51
+Bonnington,35.0,181.5,49.8,13.89,-9.15,-0.04,13.79
+Leith (Albert Street),59.0,185.0,38.11,14.19,-6.53,0.58,41.14
+Easter Road and Hawkhill Avenue,55.0,204.0,44.52,14.67,-2.86,0.12,19.84
+"Blackford, West Mains and Mayfield Road",58.0,147.5,42.29,16.11,-12.15,0.76,30.65
+The Shore and Constitution Street,76.0,195.75,46.95,16.56,-6.51,0.54,32.76
+Stockbridge,117.0,243.0,59.74,16.8,-12.87,0.47,17.34
+Canonmills and New Town North,69.0,242.0,63.89,16.97,-19.45,0.51,36.6
+Abbeyhill,93.0,209.65,59.8,17.19,-16.98,0.45,18.23
+Pilrig,67.0,170.0,40.21,17.81,-6.14,0.65,35.87
+New Town West,176.0,315.75,74.48,17.84,-15.81,0.54,41.73
+South Leith,101.0,192.5,44.46,17.92,-7.21,0.58,28.9
+Hillside and Calton Hill,159.0,228.0,69.29,18.05,-21.34,0.42,21.86
+Gorgie West,30.0,151.5,60.63,18.06,-11.37,0.21,23.66
+Dalry and Fountainbridge,153.0,232.5,61.31,18.54,3.68,0.54,31.29
+Broughton South,120.0,200.0,60.21,18.54,-19.09,0.51,23.58
+Meadowbank and Abbeyhill North,85.0,190.0,46.26,19.22,-9.05,0.38,28.12
+"Old Town, Princes Street and Leith Street",677.0,267.75,69.16,19.64,-15.34,0.5,28.43
+Deans Village,343.0,252.0,77.07,19.66,-17.0,0.29,23.38
+Western Harbour and Leith Docks,49.0,200.0,62.5,19.72,-12.9,0.46,16.38
+New Town East and Gayfield,147.0,270.5,70.89,19.81,-19.4,0.54,30.48
+Corstorphine,30.0,152.5,37.1,19.86,-5.97,0.78,34.8
+Tollcross,286.0,253.0,70.83,19.89,-14.06,0.44,25.8
+North Leith and Newhaven,57.0,160.0,66.1,19.9,-20.05,0.19,16.48
+"Canongate, Southside and Dumbiedykes",187.0,246.0,76.0,20.07,-15.47,0.27,8.33
+Portobello,45.0,148.0,56.16,20.09,-14.79,0.19,22.19
+Gorgie East,34.0,177.75,37.98,20.63,0.16,0.24,38.46
+Marchmont West,40.0,281.06,96.37,20.71,-28.08,0.48,30.25
+Broughton North and Powderhall,80.0,206.83,58.94,21.38,-18.63,0.48,23.47
+Bruntsfield,56.0,203.25,53.64,21.95,-14.14,0.54,24.17
+Newington and Dalkeith Road,76.0,179.0,70.27,21.99,-14.36,0.24,20.05
+Merchiston and Greenhill,30.0,201.75,52.94,22.13,-9.87,0.51,18.35
+Comely Bank,36.0,234.54,60.32,22.31,-13.2,0.59,9.26
+Polwarth,39.0,173.5,41.86,22.32,-5.49,0.44,38.62
+Great Junction Street,69.0,183.0,54.22,22.84,-5.88,0.31,4.43
+Shandon,33.0,192.1,63.45,23.38,-5.18,0.28,12.01
+Meadows and Southside,119.0,212.5,66.3,23.62,-20.08,0.45,17.22
+The Grange,50.0,157.3,71.83,24.17,-25.7,0.15,10.71
+Marchmont East and Sciennes,57.0,217.0,76.53,24.32,-26.15,0.14,17.6
+Granton West and Salvesen,31.0,140.0,40.79,24.54,-1.09,0.54,21.58
+Muirhouse,31.0,102.6,29.71,24.92,-3.63,0.5,30.49
+"Ratho, Ingliston and Gogar",41.0,178.0,62.82,25.86,-19.72,0.46,19.52
+Stenhouse and Saughton Mains,30.0,190.59,69.05,28.8,-10.43,0.3,11.35
+Slateford and Chesser,32.0,213.06,82.02,29.31,-13.39,0.03,6.03

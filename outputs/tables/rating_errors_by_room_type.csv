@@ -1,0 +1,4 @@
+room_type,listings,share_high,always_larger_class,logistic_accuracy,forest_accuracy,logistic_says_high,forest_says_high
+Private room,269,0.706,0.706,0.743,0.706,0.732,1.0
+Entire home/apt,685,0.634,0.634,0.709,0.685,0.644,0.8
+Shared room,6,0.5,0.5,0.5,0.5,0.333,0.0

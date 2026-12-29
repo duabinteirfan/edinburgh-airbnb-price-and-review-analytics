@@ -1,0 +1,8 @@
+feature,importance
+host_is_superhost,0.5296
+neighbourhood,0.1847
+property_type,0.1789
+room_type,0.0422
+accommodates,0.0328
+bedrooms,0.0164
+price,0.0154

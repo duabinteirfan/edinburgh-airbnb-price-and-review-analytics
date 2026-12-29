@@ -1,0 +1,5 @@
+model,RMSE,MAE,R2,MEDIAN % ERROR
+baseline (test),130.8,83.585,0.169,26.901
+before tuning (test),96.833,61.094,0.545,19.802
+after tuning (train),99.491,60.791,0.507,19.077
+after tuning (test),96.552,60.991,0.547,19.795

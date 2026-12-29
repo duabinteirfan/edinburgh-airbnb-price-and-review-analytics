@@ -1,0 +1,5 @@
+room_type,listings,median_price,mae,median_pct_error,bias,r2,gain_over_baseline
+Entire home/apt,3645.0,250.0,71.27,19.24,-14.04,0.39,26.0
+Private room,1506.0,123.75,40.79,20.91,-11.26,0.16,18.76
+Hotel room,16.0,231.25,96.99,39.4,-40.15,0.3,48.49
+Shared room,18.0,39.0,33.52,59.15,-8.76,-0.64,-58.36

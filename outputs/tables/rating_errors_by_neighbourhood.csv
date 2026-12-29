@@ -1,0 +1,12 @@
+neighbourhood,listings,share_high,always_larger_class,logistic_accuracy,forest_accuracy,logistic_says_high,forest_says_high
+Stockbridge,21,0.667,0.667,0.81,0.667,0.667,1.0
+Deans Village,56,0.661,0.661,0.786,0.625,0.625,0.929
+Hillside and Calton Hill,28,0.679,0.679,0.786,0.679,0.679,1.0
+Meadows and Southside,27,0.444,0.556,0.778,0.519,0.593,0.926
+New Town East and Gayfield,22,0.682,0.682,0.773,0.727,0.727,0.955
+New Town West,32,0.688,0.688,0.75,0.688,0.562,0.938
+"Old Town, Princes Street and Leith Street",132,0.598,0.598,0.712,0.667,0.629,0.72
+Tollcross,56,0.625,0.625,0.696,0.643,0.5,0.661
+"Canongate, Southside and Dumbiedykes",34,0.471,0.529,0.618,0.676,0.324,0.441
+Dalry and Fountainbridge,29,0.621,0.621,0.586,0.517,0.345,0.552
+Broughton South,23,0.696,0.696,0.522,0.652,0.739,0.957
