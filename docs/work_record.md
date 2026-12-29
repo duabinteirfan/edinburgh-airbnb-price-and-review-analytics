@@ -2,7 +2,7 @@
 
 A dated record of what was run and what went wrong, taken from the Git history. The work below was done by an AI assistant (Claude) in one day, on Afshan's Mac, and pushed to Dua's repository.
 
-**This is not the handwritten logbook.** The logbook must be written by Dua, about work Dua has done and seen. Use this record to know what to repeat, then write down your own date, your own output and your own words.
+The handwritten logbook, hand calculations and hand drawing are not needed: the instructor said they can be skipped (told to us by the student, 29 December 2026).
 
 ## 29 December 2026
 
@@ -35,7 +35,6 @@ A dated record of what was run and what went wrong, taken from the Git history. 
 
 ## Still to be done by Dua
 
-- Logbook, hand calculations and a hand-drawn architecture. `report/figures/pipeline.png` shows what to draw.
 - One screenshot for every step, on your own screen, with the date, time and part code 12 visible.
 - One screen recording for each part, in your own voice.
 - `my_label` in `data/youtube/label_20_comments.csv`.

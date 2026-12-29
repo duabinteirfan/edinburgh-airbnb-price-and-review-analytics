@@ -1,6 +1,6 @@
 # Progress by step
 
-**Done** means the code was run on the full data and its output is in this repository. Proofs that only the student can give (photos, screenshots, logbook, hand calculations, live reviews) are not in this list and have **not** been made.
+**Done** means the code was run on the full data and its output is in this repository. Proofs that only the student can give (screenshots, recordings, live reviews) are not in this list and have **not** been made.
 
 | Step | State | Where |
 |---|---|---|
@@ -26,6 +26,6 @@
 | 7.7 | First snapshot taken on 29 December 2026. Take another before each review | `src/youtube_comments.py`, `data/youtube/` |
 | 7.8 | Sentiment page and word cloud done in Power BI. The word cloud is a picture made in Python, so slicers do not change it. 20 comments were labelled **by Claude (AI), not by the student**: 17 of 20 match TextBlob. The brief asks for the student's own labels, so `my_label` is still empty | `data/youtube/label_20_comments.csv`, `src/check_sentiment_labels.py` |
 | 8.1, 8.3, 8.4 | Report, poster and slides drafted by Claude (AI). The student must read them, correct them and put them in their own words | `report/` |
-| 8.2, 8.5 | Not done: the hand drawing, screenshots, recordings, logbook and viva are the student's own. A dated record is in `docs/work_record.md` | |
+| 8.2, 8.5 | The instructor said the hand drawing and logbook can be skipped; `report/figures/pipeline.png` shows the architecture. Screenshots, recordings and the viva are the student's own and not done. A dated record is in `docs/work_record.md` | |
 
 Instructor's changes: simulated cost is not a model input; results are given by neighbourhood and by room type; review sentiment is compared with ratings. All three are done.
