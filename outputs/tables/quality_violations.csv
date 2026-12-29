@@ -1,0 +1,15 @@
+rule,violations
+missing_price,1097
+missing_bedrooms,48
+invalid_price,0
+extreme_price,56
+invalid_rating,0
+invalid_room_type,0
+outside_edinburgh,0
+rating_without_reviews,0
+sim_cost_not_40_to_60_pct,0
+duplicate_id,0
+missing_comment,58
+date_out_of_range,0
+invalid_sim_nights,0
+duplicate_review_id,995
