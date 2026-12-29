@@ -47,6 +47,8 @@ Notebook order: `part1_eda_pyspark`, `part2_analysis_sql`, `sentiment_vs_rating`
 | Web dashboard | `python src/export_powerbi.py`, then `python src/build_dashboard.py`, then open `site/index.html` |
 | Power BI | `python src/export_powerbi_online.py`, load `powerbi/data/Edinburgh_Airbnb_Analytics.xlsx` into Power BI Online, then apply `powerbi/model.tmdl` in TMDL view and import `powerbi/theme.json`. The map file comes from `python src/export_powerbi_map.py`. The finished report is `powerbi/Edinburgh_Airbnb_Price_and_Review_Analytics.pbix` |
 
+The report, poster and slides are in `report/`. A dated record of the work is in `docs/work_record.md`.
+
 BigQuery needs `GOOGLE_CLOUD_PROJECT` and `GOOGLE_APPLICATION_CREDENTIALS`. YouTube needs `YOUTUBE_API_KEY`.
 
 HDFS uses ports 9100 and 9970 instead of 9000 and 9870, so it cannot clash with another Hadoop project on the same computer.
