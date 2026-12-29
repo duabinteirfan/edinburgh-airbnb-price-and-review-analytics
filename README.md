@@ -44,7 +44,8 @@ Notebook order: `part1_eda_pyspark`, `part2_analysis_sql`, `sentiment_vs_rating`
 | BigQuery tables | `python src/bigquery_etl.py` (add `--dry-run` to test without Google) |
 | BigQuery queries | `python src/run_bigquery_sql.py 2018-03-01` |
 | YouTube snapshot | `python src/youtube_comments.py UCtq_gW6zAWJysFn5MpBNRuw` |
-| Dashboard | `python src/export_powerbi.py`, then `python src/build_dashboard.py`, then open `site/index.html` |
+| Web dashboard | `python src/export_powerbi.py`, then `python src/build_dashboard.py`, then open `site/index.html` |
+| Power BI | `python src/export_powerbi_online.py`, load `powerbi/data/Edinburgh_Airbnb_Analytics.xlsx` into Power BI Online, then apply `powerbi/model.tmdl` in TMDL view |
 
 BigQuery needs `GOOGLE_CLOUD_PROJECT` and `GOOGLE_APPLICATION_CREDENTIALS`. YouTube needs `YOUTUBE_API_KEY`.
 

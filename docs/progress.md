@@ -17,10 +17,14 @@
 | 6.1 to 6.3 | Done | `notebooks/part6_quality_privacy.ipynb` |
 | 6.4 | Done | `notebooks/part4_models.ipynb`, `outputs/tables/` |
 | 6.5 | Done | `src/access_control.sh`, `docs/access_control_output.txt` |
-| 7.1 to 7.5 | Web dashboard used **in place of Power BI**: ask the instructor to approve this. No .pbix. The Power BI measures are not tested | `site/index.html`, `src/build_dashboard.py`, `powerbi/` |
+| 7.1 | Part done. One Excel workbook with 8 tables was loaded into Power BI Online and linked. MySQL, CSV and JSON imports were not done in Power BI | `powerbi/data/Edinburgh_Airbnb_Analytics.xlsx`, `src/export_powerbi_online.py` |
+| 7.2 | Part done: type changes, calculated table, calculated columns and measures. Column quality and profile, replace, split and index steps not done | `powerbi/model.tmdl` |
+| 7.3 | Part done: card, bar, column, line, scatter, pie and table. Heat map, treemap, waterfall, funnel, gauge and map not built in Power BI | |
+| 7.4 | Done. Totals checked against the project's own figures | `powerbi/model.tmdl` |
+| 7.5 | Done in **Power BI Online**, in **Afshan Sifat's** student account because Dua has no student email: tell the instructor. No .pbix saved yet. The web dashboard is a second version | report "Edinburgh Airbnb Price and Review Analytics", `site/index.html` |
 | 7.6 | Not done: needs a Google Sheet | |
 | 7.7 | First snapshot taken on 29 December 2026. Take another before each review | `src/youtube_comments.py`, `data/youtube/` |
-| 7.8 | Sentiment page done. The student still has to label 20 comments by hand | `data/youtube/label_20_comments.csv` |
+| 7.8 | Sentiment page done in Power BI and on the web. No word cloud in Power BI. The student still has to label 20 comments by hand | `data/youtube/label_20_comments.csv` |
 | 8.1 to 8.5 | Not started. `docs/findings.md` has the results for the report | |
 
 Instructor's changes: simulated cost is not a model input; results are given by neighbourhood and by room type; review sentiment is compared with ratings. All three are done.

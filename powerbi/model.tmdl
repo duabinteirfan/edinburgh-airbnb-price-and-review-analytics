@@ -1,0 +1,110 @@
+createOrReplace
+
+	table YearAxis
+
+		column Year
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: [Year]
+
+		partition YearAxis = calculated
+			source = SELECTCOLUMNS(GENERATESERIES(2010, 2027), "Year", [Value])
+
+	relationship 5d0c5b3e-8a51-4c0e-9d0b-2a6f7d3c1e42
+		fromColumn: tStays.year
+		toColumn: YearAxis.Year
+
+	ref table tStays
+
+		measure 'Total reviews' = SUM(tStays[reviews])
+			formatString: #,0
+
+		measure 'Nights (simulated)' = SUM(tStays[sim_nights])
+			formatString: #,0
+
+		measure 'Revenue (simulated)' = SUM(tStays[sim_revenue])
+			formatString: £#,0
+
+		measure 'Expenses (simulated)' = SUM(tStays[sim_expenses])
+			formatString: £#,0
+
+		measure 'Profit (simulated)' = [Revenue (simulated)] - [Expenses (simulated)]
+			formatString: £#,0
+
+		measure 'Simulated revenue (full years)' = IF(MAX(YearAxis[Year]) <= 2025, [Revenue (simulated)])
+			formatString: £#,0
+
+		measure 'Simulated expenses (full years)' = IF(MAX(YearAxis[Year]) <= 2025, [Expenses (simulated)])
+			formatString: £#,0
+
+		measure 'Simulated profit (full years)' = IF(MAX(YearAxis[Year]) <= 2025, [Profit (simulated)])
+			formatString: £#,0
+
+		measure 'Simulated revenue forecast' = VAR y = MAX(YearAxis[Year]) VAR history = ADDCOLUMNS(FILTER(ALL(YearAxis[Year]), YearAxis[Year] >= 2022 && YearAxis[Year] <= 2025), "@r", [Revenue (simulated)]) VAR fit = LINESTX(history, [@r], YearAxis[Year]) VAR slope = MAXX(fit, [Slope1]) VAR base = MAXX(fit, [Intercept]) RETURN SWITCH(TRUE(), y = 2025, [Revenue (simulated)], y > 2025, base + slope * y)
+			formatString: £#,0
+
+		measure 'Bar colour' = VAR best = MAXX(ALLSELECTED(tNeighbourhoods[neighbourhood]), [Profit (simulated)]) RETURN IF([Profit (simulated)] = best, "#F47230", "#257DE0")
+
+		measure 'Highest profit (simulated)' = VAR best = MAXX(ALLSELECTED(tNeighbourhoods[neighbourhood]), [Profit (simulated)]) RETURN IF([Profit (simulated)] = best, [Profit (simulated)])
+			formatString: £#,0
+
+		measure 'Rest of top 5 profit (simulated)' = VAR place = RANKX(ALLSELECTED(tNeighbourhoods[neighbourhood]), [Profit (simulated)]) RETURN IF(place > 1 && place <= 5, [Profit (simulated)])
+			formatString: £#,0
+
+		measure 'Bottom 5 profit (simulated)' = VAR place = RANKX(FILTER(ALLSELECTED(tNeighbourhoods[neighbourhood]), NOT ISBLANK([Profit (simulated)])), [Profit (simulated)], , ASC) RETURN IF(NOT ISBLANK([Profit (simulated)]) && place <= 5, [Profit (simulated)])
+			formatString: £#,0
+
+	ref table tListings
+
+		measure 'Listings' = DISTINCTCOUNT(tListings[id])
+			formatString: #,0
+
+		measure 'Median price' = MEDIAN(tListings[price])
+			formatString: £#,0
+
+		measure 'Average rating' = AVERAGE(tListings[review_scores_rating])
+			formatString: 0.00
+
+		measure 'Share rated high' = DIVIDE(CALCULATE([Listings], tListings[rating_class] = "High"), CALCULATE([Listings], NOT ISBLANK(tListings[review_scores_rating])))
+			formatString: 0%
+
+		measure 'Average review sentiment' = AVERAGE(tListings[mean_sentiment])
+			formatString: 0.000
+
+		measure 'Neighbourhoods' = DISTINCTCOUNT(tListings[neighbourhood])
+			formatString: #,0
+
+		column 'Group size' = IF(tListings[accommodates] >= 5, "Group (5+)", IF(tListings[accommodates] >= 2, "Couple or family", "Solo"))
+			dataType: string
+			summarizeBy: none
+
+		column 'Review sentiment group' = IF(tListings[english_reviews] >= 5 && NOT ISBLANK(tListings[review_scores_rating]) && NOT ISBLANK(tListings[mean_sentiment]), SWITCH(TRUE(), tListings[mean_sentiment] <= 0.3818, "1 least positive", tListings[mean_sentiment] <= 0.4076, "2", tListings[mean_sentiment] <= 0.4255, "3", tListings[mean_sentiment] <= 0.44662, "4", "5 most positive"))
+			dataType: string
+			summarizeBy: none
+
+	ref table tPriceErrors
+
+		measure 'Typical price error by neighbourhood' = AVERAGE(tPriceErrors[median_pct_error]) / 100
+			formatString: 0.0%
+
+	ref table tRoomErrors
+
+		measure 'Typical price error by room type' = AVERAGE(tRoomErrors[median_pct_error]) / 100
+			formatString: 0.0%
+
+	ref table tVideos
+
+		measure 'Videos' = DISTINCTCOUNT(tVideos[video_id])
+			formatString: #,0
+
+		measure 'Views' = SUM(tVideos[viewCount])
+			formatString: #,0
+
+	ref table tComments
+
+		measure 'Comments' = COUNTROWS(tComments)
+			formatString: #,0
+
+		measure 'Average comment sentiment' = AVERAGE(tComments[sentiment])
+			formatString: 0.00
+
