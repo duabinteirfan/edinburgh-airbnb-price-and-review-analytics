@@ -72,7 +72,11 @@ Only a little. High means a rating of 4.8 or more.
 - It is far from perfect: 38% of the least positive listings are still rated High.
 - This is a link, not a cause. The same guests write the review and give the rating. For that reason sentiment is not an input to the rating model.
 
-## 4. Limits
+## 4. What do people say about Edinburgh on YouTube?
+
+The 20 most viewed videos of the channel Rhona The Unicorn, 29 December 2026: 1,010 English comments. 61% are positive, 31% neutral and 8% negative. Airbnb reviews are far more positive (97%). At most 100 comments were read per video, and one channel's fans do not stand for all visitors.
+
+## 5. Limits
 
 - **Prices are quotes.** Each price is for one stay on one date, mostly September to November 2026. It is not a yearly average, and season is not in the model.
 - **No price for 1,097 listings (17%).** They are left out of the price model and may differ from the rest.
@@ -82,6 +86,6 @@ Only a little. High means a rating of 4.8 or more.
 - **Shared reviews.** 305 reviews appear on several listings at once and add 995 rows (0.14%).
 - **Revenue, expenses and profit are simulated.** They show the method and say nothing about real hosts.
 
-## 5. Ethics
+## 6. Ethics
 
 The data is public and licensed CC BY 4.0. Names and ids were removed before loading. A price or rating guess should not be used to judge a host, above all in areas and room types where the model is weak.

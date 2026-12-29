@@ -1,6 +1,6 @@
 # Edinburgh Airbnb: price and guest review analytics
 
-What sets the price of an Airbnb in Edinburgh, and what goes with a high guest rating? This project studies 6,342 listings and 714,112 reviews with HDFS, PySpark, Spark ML and Structured Streaming. Files for BigQuery and Power BI are included.
+What sets the price of an Airbnb in Edinburgh, and what goes with a high guest rating? This project studies 6,342 listings and 714,112 reviews with HDFS, PySpark, Spark ML and Structured Streaming. Results are also loaded to BigQuery and shown in a web dashboard.
 
 **Author:** Dua Binte Irfan, BS Data Science, Institute of Management Sciences, Peshawar
 **Data:** [Inside Airbnb](https://insideairbnb.com/get-the-data/), Edinburgh, 19 September 2026, licence CC BY 4.0
@@ -41,11 +41,15 @@ Notebook order: `part1_eda_pyspark`, `part2_analysis_sql`, `sentiment_vs_rating`
 | Rating web apps | `python src/rating_apps.py logistic` or `forest` |
 | Streaming | `python src/stream_prepare.py`, then `src/stream_copy.sh`, and in another terminal `python src/stream_run.py console` |
 | Access control test | `src/access_control.sh` |
-| BigQuery tables | `python src/bigquery_etl.py --dry-run` |
-| Power BI files | `python src/export_powerbi.py` |
+| BigQuery tables | `python src/bigquery_etl.py` (add `--dry-run` to test without Google) |
+| BigQuery queries | `python src/run_bigquery_sql.py 2018-03-01` |
+| YouTube snapshot | `python src/youtube_comments.py UCtq_gW6zAWJysFn5MpBNRuw` |
+| Dashboard | `python src/export_powerbi.py`, then `python src/build_dashboard.py`, then open `site/index.html` |
+
+BigQuery needs `GOOGLE_CLOUD_PROJECT` and `GOOGLE_APPLICATION_CREDENTIALS`. YouTube needs `YOUTUBE_API_KEY`.
 
 HDFS uses ports 9100 and 9970 instead of 9000 and 9870, so it cannot clash with another Hadoop project on the same computer.
 
 ## Privacy
 
-Names and ids of guests and hosts are never read into the project. Raw data and review text are not in this repository. Keys are read from the environment and never saved.
+Names and ids of guests and hosts are never read into the project. Raw data and review text are not in this repository. YouTube comments are saved without their authors, and @names are hidden. Keys are read from the environment and never saved.
