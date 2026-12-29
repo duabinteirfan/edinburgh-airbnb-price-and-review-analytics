@@ -1,0 +1,73 @@
+
+$ hdfs dfs -mkdir -p /user/dua/airbnb/raw
+
+$ hdfs dfs -put -f data/processed/listings.csv data/processed/reviews.csv /user/dua/airbnb/raw/
+
+$ hdfs dfs -ls -h /user/dua/airbnb/raw
+Found 2 items
+-rw-r--r--   1 macbookpro2017 supergroup    813.1 K 2026-12-29 15:26 /user/dua/airbnb/raw/listings.csv
+-rw-r--r--   1 macbookpro2017 supergroup    198.7 M 2026-12-29 15:26 /user/dua/airbnb/raw/reviews.csv
+
+$ hdfs dfs -du -h /user/dua/airbnb
+199.5 M  199.5 M  /user/dua/airbnb/raw
+
+$ hdfs dfs -cat /user/dua/airbnb/raw/listings.csv | head -3
+id,neighbourhood,latitude,longitude,room_type,property_type,host_is_superhost,accommodates,bedrooms,price,price_quote_checkin_date,number_of_reviews,review_scores_rating,sim_cost_per_night
+15420,"Old Town, Princes Street and Leith Street",55.95759,-3.18805,Entire home/apt,Entire rental unit,t,2,1.0,197.5,2026-11-23,718,4.98,113.88
+24288,"Canongate, Southside and Dumbiedykes",55.94498,-3.18529,Entire home/apt,Entire loft,t,4,2.0,182.0,2026-11-22,443,4.65,100.26
+
+$ hdfs dfs -get -f /user/dua/airbnb/raw/listings.csv /tmp/listings_from_hdfs.csv
+copy from HDFS is identical
+
+$ hdfs fsck /user/dua/airbnb -files -blocks
+Connecting to namenode via http://localhost:9870/fsck?ugi=macbookpro2017&files=1&blocks=1&path=%2Fuser%2Fdua%2Fairbnb
+FSCK started by macbookpro2017 (auth:SIMPLE) from /127.0.0.1 for path /user/dua/airbnb at Tue Dec 29 15:26:19 PKT 2026
+
+/user/dua/airbnb <dir>
+/user/dua/airbnb/raw <dir>
+/user/dua/airbnb/raw/listings.csv 832580 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-1794633570-192.168.100.32-1798539901424:blk_1073741825_1001 len=832580 Live_repl=1
+
+/user/dua/airbnb/raw/reviews.csv 208308747 bytes, replicated: replication=1, 2 block(s):  OK
+0. BP-1794633570-192.168.100.32-1798539901424:blk_1073741826_1002 len=134217728 Live_repl=1
+1. BP-1794633570-192.168.100.32-1798539901424:blk_1073741827_1003 len=74091019 Live_repl=1
+
+
+Status: HEALTHY
+ Number of data-nodes:	1
+ Number of racks:		1
+ Total dirs:			2
+ Total symlinks:		0
+
+Replicated Blocks:
+ Total size:	209141327 B
+ Total files:	2
+ Total blocks (validated):	3 (avg. block size 69713775 B)
+ Minimally replicated blocks:	3 (100.0 %)
+ Over-replicated blocks:	0 (0.0 %)
+ Under-replicated blocks:	0 (0.0 %)
+ Mis-replicated blocks:		0 (0.0 %)
+ Default replication factor:	1
+ Average block replication:	1.0
+ Missing blocks:		0
+ Corrupt blocks:		0
+ Missing replicas:		0 (0.0 %)
+ Blocks queued for replication:	0
+
+Erasure Coded Block Groups:
+ Total size:	0 B
+ Total files:	0
+ Total block groups (validated):	0
+ Minimally erasure-coded block groups:	0
+ Over-erasure-coded block groups:	0
+ Under-erasure-coded block groups:	0
+ Unsatisfactory placement block groups:	0
+ Average block group size:	0.0
+ Missing block groups:		0
+ Corrupt block groups:		0
+ Missing internal blocks:	0
+ Blocks queued for replication:	0
+FSCK ended at Tue Dec 29 15:26:19 PKT 2026 in 19 milliseconds
+
+
+The filesystem under path '/user/dua/airbnb' is HEALTHY
