@@ -1,0 +1,39 @@
+{
+  "name": "Edinburgh Airbnb",
+  "dataColors": [
+    "#1F6F6B",
+    "#D9952F",
+    "#4A4E8C",
+    "#B5473C",
+    "#8DB5A5",
+    "#7A6A58",
+    "#C9B27C",
+    "#5E7F92"
+  ],
+  "good": "#1F6F6B",
+  "neutral": "#D9952F",
+  "bad": "#B5473C",
+  "maximum": "#6FB0A6",
+  "center": "#D9E5E0",
+  "minimum": "#F4F1EA",
+  "background": "#FFFFFF",
+  "foreground": "#24312F",
+  "tableAccent": "#1F6F6B",
+  "hyperlink": "#1F6F6B",
+  "visualStyles": {
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F4F2EC"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

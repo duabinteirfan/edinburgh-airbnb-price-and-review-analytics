@@ -76,6 +76,8 @@ Only a little. High means a rating of 4.8 or more.
 
 The 20 most viewed videos of the channel Rhona The Unicorn, 29 December 2026: 1,010 English comments. 61% are positive, 31% neutral and 8% negative. Airbnb reviews are far more positive (97%). At most 100 comments were read per video, and one channel's fans do not stand for all visitors.
 
+As a check, Claude (AI) read 20 random comments and labelled them without seeing TextBlob's labels. They agree on 17 of 20. All three misses are friendly comments that TextBlob calls neutral, and one of them is in Spanish, so the English filter is not perfect either. The real share of positive comments is probably a little higher than 61%. These are not the student's own labels.
+
 ## 5. Limits
 
 - **Prices are quotes.** Each price is for one stay on one date, mostly September to November 2026. It is not a yearly average, and season is not in the model.

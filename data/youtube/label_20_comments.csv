@@ -1,21 +1,21 @@
-video_id,date,comment,my_label
-q4xiwGGkGjI,2026-05-06T06:24:59Z,Ohh God this beauty ❤ mind blowing loving it 🥰,
-XWlt-QxtdsE,2025-03-20T04:49:00Z,Oh I would love to go there ..,
-ur4fShhNwJ4,2025-08-12T12:00:35Z,It’s been beautiful and sunny for months this year my wellies have melted 😂😂😂,
-VCqBaQ7tSpk,2025-08-25T18:52:56Z,LOVE ❤❤❤ EDIMBURGH ❤❤❤❤,
-xv0hiUT82LU,2025-12-09T00:03:13Z,you should play forza horizon 4,
-wcYk49FLkh4,2026-10-13T00:02:22Z,Run out of things to do in a day? Utter crap. Edinburgh is a large city and even natives never see it all in their lifetimes.,
-LctqBeR209k,2026-10-14T02:09:59Z,"Grandiosa ciudad ,me iría encantada a vivir ahi, felicitaciones.hermoso video.un cordial saludo.💫💫💫💫💫💫💫",
-OxaakFa-H9s,2026-12-28T09:44:15Z,"Charming! Yes, keep talking! 👄",
-F4qPIrdf-mU,2025-03-16T03:46:08Z,This place is full of ancient charm.,
-1kzYvPt1jUc,2026-11-08T23:31:16Z,♥️ Love Scotland ♥️💯 Great memories from the Lochs and The Fringe♥️🇨🇴♥️🏴󠁧󠁢󠁳󠁣󠁴󠁿♥️🇨🇴♥️🏴󠁧󠁢󠁳󠁣󠁴󠁿,
-0LGpM8BQf7Y,2026-12-07T05:51:41Z,I love the rain in Edinburgh and the architecture,
-GEyLyuDggkA,2025-09-19T01:33:32Z,"Very beautiful place, been there last June 2025",
-aeLoeCIGD2o,2025-03-08T16:16:02Z,I can’t wait to go back home 😢,
-XWlt-QxtdsE,2025-03-14T18:34:28Z,Wish I could live there and leave this God forsaken South Africa,
-aeLoeCIGD2o,2025-02-27T09:39:46Z,❤Very Beautiful City 👍,
-XWlt-QxtdsE,2025-03-10T09:31:27Z,Would be a pleasure to walk to work in the morning there,
-wcYk49FLkh4,2026-10-29T18:40:35Z,That's great! Thanks!😊😺,
-EirqXV8z_1Y,2025-03-04T03:49:51Z,I love this type of mood. Which season this is ?,
-aeLoeCIGD2o,2025-02-28T21:08:12Z,The Scots is in me. {Irwin},
-XWlt-QxtdsE,2025-03-28T12:04:32Z,Edinburgh is absolutely magical 😍,
+video_id,date,comment,my_label,claude_label
+q4xiwGGkGjI,2026-05-06T06:24:59Z,Ohh God this beauty ❤ mind blowing loving it 🥰,,Positive
+XWlt-QxtdsE,2025-03-20T04:49:00Z,Oh I would love to go there ..,,Positive
+ur4fShhNwJ4,2025-08-12T12:00:35Z,It’s been beautiful and sunny for months this year my wellies have melted 😂😂😂,,Positive
+VCqBaQ7tSpk,2025-08-25T18:52:56Z,LOVE ❤❤❤ EDIMBURGH ❤❤❤❤,,Positive
+xv0hiUT82LU,2025-12-09T00:03:13Z,you should play forza horizon 4,,Neutral
+wcYk49FLkh4,2026-10-13T00:02:22Z,Run out of things to do in a day? Utter crap. Edinburgh is a large city and even natives never see it all in their lifetimes.,,Negative
+LctqBeR209k,2026-10-14T02:09:59Z,"Grandiosa ciudad ,me iría encantada a vivir ahi, felicitaciones.hermoso video.un cordial saludo.💫💫💫💫💫💫💫",,Positive
+OxaakFa-H9s,2026-12-28T09:44:15Z,"Charming! Yes, keep talking! 👄",,Positive
+F4qPIrdf-mU,2025-03-16T03:46:08Z,This place is full of ancient charm.,,Positive
+1kzYvPt1jUc,2026-11-08T23:31:16Z,♥️ Love Scotland ♥️💯 Great memories from the Lochs and The Fringe♥️🇨🇴♥️🏴󠁧󠁢󠁳󠁣󠁴󠁿♥️🇨🇴♥️🏴󠁧󠁢󠁳󠁣󠁴󠁿,,Positive
+0LGpM8BQf7Y,2026-12-07T05:51:41Z,I love the rain in Edinburgh and the architecture,,Positive
+GEyLyuDggkA,2025-09-19T01:33:32Z,"Very beautiful place, been there last June 2025",,Positive
+aeLoeCIGD2o,2025-03-08T16:16:02Z,I can’t wait to go back home 😢,,Positive
+XWlt-QxtdsE,2025-03-14T18:34:28Z,Wish I could live there and leave this God forsaken South Africa,,Positive
+aeLoeCIGD2o,2025-02-27T09:39:46Z,❤Very Beautiful City 👍,,Positive
+XWlt-QxtdsE,2025-03-10T09:31:27Z,Would be a pleasure to walk to work in the morning there,,Positive
+wcYk49FLkh4,2026-10-29T18:40:35Z,That's great! Thanks!😊😺,,Positive
+EirqXV8z_1Y,2025-03-04T03:49:51Z,I love this type of mood. Which season this is ?,,Positive
+aeLoeCIGD2o,2025-02-28T21:08:12Z,The Scots is in me. {Irwin},,Neutral
+XWlt-QxtdsE,2025-03-28T12:04:32Z,Edinburgh is absolutely magical 😍,,Positive

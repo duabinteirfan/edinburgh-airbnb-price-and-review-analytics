@@ -19,12 +19,12 @@
 | 6.5 | Done | `src/access_control.sh`, `docs/access_control_output.txt` |
 | 7.1 | Part done. One Excel workbook with 8 tables was loaded into Power BI Online and linked. MySQL, CSV and JSON imports were not done in Power BI | `powerbi/data/Edinburgh_Airbnb_Analytics.xlsx`, `src/export_powerbi_online.py` |
 | 7.2 | Part done: type changes, calculated table, calculated columns and measures. Column quality and profile, replace, split and index steps not done | `powerbi/model.tmdl` |
-| 7.3 | Part done: card, bar, column, line, scatter, pie and table. Heat map, treemap, waterfall, funnel, gauge and map not built in Power BI | |
+| 7.3 | Done: card, bar, column, line, scatter, pie, table, heat map, treemap, waterfall, funnel, gauge and map. The institute's Power BI has the standard map switched off, so the map is a shape map drawn from the Inside Airbnb neighbourhood boundaries | page "Visual gallery", `src/export_powerbi_map.py`, `powerbi/edinburgh_neighbourhoods.topojson` |
 | 7.4 | Done. Totals checked against the project's own figures | `powerbi/model.tmdl` |
-| 7.5 | Done in **Power BI Online**, in **Afshan Sifat's** student account because Dua has no student email: tell the instructor. No .pbix saved yet. The web dashboard is a second version | report "Edinburgh Airbnb Price and Review Analytics", `site/index.html` |
+| 7.5 | Done in **Power BI Online**, in **Afshan Sifat's** student account because Dua has no student email: tell the instructor. Six pages. The .pbix was downloaded from there and has not been opened in Power BI Desktop. The web dashboard is a second version | `powerbi/Edinburgh_Airbnb_Price_and_Review_Analytics.pbix`, `powerbi/theme.json`, `site/index.html` |
 | 7.6 | Not done: needs a Google Sheet | |
 | 7.7 | First snapshot taken on 29 December 2026. Take another before each review | `src/youtube_comments.py`, `data/youtube/` |
-| 7.8 | Sentiment page done in Power BI and on the web. No word cloud in Power BI. The student still has to label 20 comments by hand | `data/youtube/label_20_comments.csv` |
+| 7.8 | Sentiment page done in Power BI and on the web. No word cloud in Power BI. 20 comments were labelled **by Claude (AI), not by the student**: 17 of 20 match TextBlob. The brief asks for the student's own labels, so `my_label` is still empty | `data/youtube/label_20_comments.csv`, `src/check_sentiment_labels.py` |
 | 8.1 to 8.5 | Not started. `docs/findings.md` has the results for the report | |
 
 Instructor's changes: simulated cost is not a model input; results are given by neighbourhood and by room type; review sentiment is compared with ratings. All three are done.

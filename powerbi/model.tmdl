@@ -74,6 +74,9 @@ createOrReplace
 		measure 'Neighbourhoods' = DISTINCTCOUNT(tListings[neighbourhood])
 			formatString: #,0
 
+		measure 'Full scale (100%)' = 1
+			formatString: 0%
+
 		column 'Group size' = IF(tListings[accommodates] >= 5, "Group (5+)", IF(tListings[accommodates] >= 2, "Couple or family", "Solo"))
 			dataType: string
 			summarizeBy: none
