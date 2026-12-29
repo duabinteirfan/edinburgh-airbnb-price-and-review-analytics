@@ -12,17 +12,19 @@ listings = pd.read_csv(PROCESSED / "listings.csv").merge(
     pd.read_csv(PROCESSED / "listing_sentiment.csv"), left_on="id", right_on="listing_id", how="left").drop(columns="listing_id")
 listings["rating_class"] = pd.cut(listings.review_scores_rating, [0, 4.8, 5.1], right=False, labels=["Normal", "High"])
 
-prices = spark.createDataFrame(listings[["id", "neighbourhood", "room_type", "price", "sim_cost_per_night"]].dropna())
+prices = spark.createDataFrame(listings[["id", "neighbourhood", "room_type", "price", "sim_cost_per_night"]])
 monthly = (
     spark.read.parquet(f"{HDFS}/reviews_scored").join(prices, F.col("listing_id") == F.col("id"))
     .groupBy(F.trunc("date", "month").alias("month"), "neighbourhood", "room_type")
-    .agg(F.count("*").alias("reviews"), F.sum("sim_nights_stayed").alias("sim_nights"),
-         F.round(F.sum(F.col("sim_nights_stayed") * F.col("price")), 2).alias("sim_revenue"),
-         F.round(F.sum(F.col("sim_nights_stayed") * F.col("sim_cost_per_night")), 2).alias("sim_expenses"),
+    .agg(F.count("*").alias("reviews"), F.sum(F.when(~F.isnan("price"), F.col("sim_nights_stayed"))).alias("sim_nights"),
+         F.round(F.sum(F.col("sim_nights_stayed") * F.nanvl("price", F.lit(None))), 2).alias("sim_revenue"),
+         F.round(F.sum(F.col("sim_nights_stayed") * F.nanvl("sim_cost_per_night", F.lit(None))), 2).alias("sim_expenses"),
          F.round(F.avg(F.when(F.col("is_english"), F.col("sentiment"))), 4).alias("mean_sentiment"))
     .orderBy("month", "neighbourhood", "room_type").toPandas()
 )
 spark.stop()
+# Every review is counted. Nights and money need a price, so listings without one add 0 there.
+monthly = monthly.fillna({"sim_nights": 0, "sim_revenue": 0, "sim_expenses": 0}).astype({"sim_nights": int})
 
 monthly.to_csv(OUT / "monthly_stays.csv", index=False)
 listings.to_excel(OUT / "listings.xlsx", index=False)
