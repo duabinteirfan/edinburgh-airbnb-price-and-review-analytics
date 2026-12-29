@@ -1,0 +1,139 @@
+BigQuery results, month 2018-03, project bda-dua-374531
+
+1. Trips, distance and money in the month
+job 45183383-e07b-4c05-926d-9ed2163c4254 | 4.11 GB read | 1 rows
+  trips  mean_miles          total_paid
+9430358 2.860000000 150558626.440000000
+
+2. Trips per day
+job 89a5043f-e975-4c15-8e75-833ae0c506ec | 0.82 GB read | 31 rows
+       day  trips
+2018-03-01 332862
+2018-03-02 326980
+2018-03-03 316863
+2018-03-04 286405
+2018-03-05 290661
+2018-03-06 315757
+2018-03-07 233281
+2018-03-08 326673
+2018-03-09 348471
+2018-03-10 342113
+2018-03-11 278500
+2018-03-12 293877
+
+3. Trips per hour of the day
+job 11eb360f-0815-4064-9ca0-95906ed5eed6 | 0.82 GB read | 24 rows
+ hour  trips
+    0 297835
+    1 202536
+    2 136334
+    3 110836
+    4  88726
+    5  93908
+    6 213577
+    7 354338
+    8 447970
+    9 447818
+   10 437352
+   11 450300
+
+4. Payment types
+job 2c386a6d-7f57-4ae5-9317-113511036503 | 2.78 GB read | 4 rows
+payment_type   trips    mean_tip
+           1 6560928 2.660000000
+           2 2804857        0E-9
+           3   50979        0E-9
+           4   13594        0E-9
+
+5. Busiest pickup zones
+job 69a2f71f-7216-4d5d-8111-c54137a9c485 | 1.32 GB read | 10 rows
+                   zone_name   borough  trips
+       Upper East Side South Manhattan 371572
+              Midtown Center Manhattan 366675
+       Upper East Side North Manhattan 341803
+   Times Sq/Theatre District Manhattan 336197
+                Midtown East Manhattan 335701
+Penn Station/Madison Sq West Manhattan 315740
+                 Murray Hill Manhattan 309322
+                    Union Sq Manhattan 305552
+                Clinton East Manhattan 303719
+         Lincoln Square East Manhattan 268670
+
+6. Fare per mile by borough
+job e3991ff3-e115-4d11-b341-0a2f6e0abbaa | 4.61 GB read | 6 rows
+      borough   trips fare_per_mile
+          EWR     175   9.370000000
+    Manhattan 8531468   4.770000000
+     Brooklyn  120717   4.040000000
+        Bronx    9637   3.880000000
+Staten Island     103   3.570000000
+       Queens  550805   3.110000000
+
+7. Dearest routes with at least 500 trips
+job 72e88bd1-50ae-4f06-9274-1e529240011e | 3.46 GB read | 10 rows
+pickup_location_id dropoff_location_id  trips    mean_fare
+               264                 265    665 94.560000000
+               107                   4   2621 89.510000000
+               138                 265   3004 84.830000000
+               265                 265   3800 76.990000000
+               132                 265   4913 76.980000000
+                 1                   1    614 76.580000000
+               162                   1    932 74.540000000
+               163                   1   1078 73.630000000
+               186                 265    524 73.290000000
+               161                   1   1153 72.480000000
+
+8. Three busiest zones of each day (window function)
+job dfbd86d3-a814-4461-b71b-1df6158c48f8 | 1.32 GB read | 93 rows
+       day pickup_location_id  trips
+2018-03-01                237  14421
+2018-03-01                161  14335
+2018-03-01                162  13820
+2018-03-02                236  13640
+2018-03-02                161  13487
+2018-03-02                237  13216
+2018-03-03                 79  13024
+2018-03-03                237  10908
+2018-03-03                236  10652
+2018-03-04                 79  12696
+2018-03-04                230   9964
+2018-03-04                186   9915
+
+9. Seven-day moving average
+job fa1e9c4a-da29-4320-9733-30ce00a15c5e | 0.82 GB read | 31 rows
+       day  trips  moving_average
+2018-03-01 332862        332862.0
+2018-03-02 326980        329921.0
+2018-03-03 316863        325568.0
+2018-03-04 286405        315778.0
+2018-03-05 290661        310754.0
+2018-03-06 315757        311588.0
+2018-03-07 233281        300401.0
+2018-03-08 326673        299517.0
+2018-03-09 348471        302587.0
+2018-03-10 342113        306194.0
+2018-03-11 278500        305065.0
+2018-03-12 293877        305525.0
+
+10. Anomalies: impossible trips
+job be55b77a-e4df-4752-be09-23c36ffab23d | 4.94 GB read | 1 rows
+ no_fare  no_distance  no_time  very_high_fare
+    7828        60898     7779              39
+
+Own data: stays priced at more than twice the median of their neighbourhood
+job b3d67469-21b7-4429-a876-9e4bf12d78c0 | 0.00 GB read | 68 rows
+          review_id                           neighbourhood   price  median_price  times_median
+1247774879586585218    Inverleith, Goldenacre and Warriston  660.50         28.35         23.30
+1540549649842813559                           New Town West 2518.00        250.00         10.07
+1422457135902764063                             Stockbridge 2313.50        244.50          9.46
+1169513523249219765                Hillside and Calton Hill 1292.00        207.50          6.23
+1168042216094228775 Blackford, West Mains and Mayfield Road  835.00        180.50          4.63
+1454997099828132749                           New Town West 1115.00        250.00          4.46
+1251387599835386314                           New Town West  975.00        250.00          3.90
+1414500773963482591                Hillside and Calton Hill  779.67        207.50          3.76
+1140475671226184598                             The Calders  192.00         52.25          3.67
+1468071656959099279              New Town East and Gayfield  700.00        209.00          3.35
+1307945046361219924                               Tollcross  826.00        250.00          3.30
+1188308989599399965                Merchiston and Greenhill  500.00        159.00          3.14
+
+total read: 25.0 GB

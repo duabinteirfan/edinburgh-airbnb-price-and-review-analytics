@@ -1,5 +1,5 @@
 -- BigQuery SQL for Part 3.
--- NOT RUN YET: it needs a Google Cloud project. The taxi queries cover the topics named in the
+-- Run it with: python src/run_bigquery_sql.py   (results: docs/bigquery_query_output.txt). The taxi queries cover the topics named in the
 -- brief (basics, location and fare, windows and anomalies). The lab manual's own queries 1-10
 -- were not available, so compare them with the manual and use its wording where they differ.
 DECLARE month_start DATE DEFAULT DATE '2018-03-01';   -- change to the month your instructor gives you

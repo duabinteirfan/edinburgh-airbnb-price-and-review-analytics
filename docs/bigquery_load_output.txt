@@ -1,0 +1,36 @@
+== run 1
+rows in each source: [500, 500] | combined: 1000
+after cleaning: 1000
+rows before and after exploding topics: 1000 -> 1563
+sales_dw.stays               (1000, 7)
+sales_dw.listings            (825, 4)
+sales_dw.neighbourhoods      (97, 3)
+survey.reviews_combined      (1000, 10)
+survey.review_topics         (1563, 4)
+survey.review_topics job 2d0b66ae-b548-498c-a884-6e2cd0f8d599
+client.query: 1000
+client.list_rows: 1000
+read_gbq: 1000
+sales_dw.stays: sent 1000, stored 1000
+sales_dw.listings: sent 825, stored 825
+sales_dw.neighbourhoods: sent 97, stored 97
+survey.reviews_combined: sent 1000, stored 1000
+survey.review_topics: sent 1563, stored 1563
+== run 2
+rows in each source: [500, 500] | combined: 1000
+after cleaning: 1000
+rows before and after exploding topics: 1000 -> 1563
+sales_dw.stays               (1000, 7)
+sales_dw.listings            (825, 4)
+sales_dw.neighbourhoods      (97, 3)
+survey.reviews_combined      (1000, 10)
+survey.review_topics         (1563, 4)
+survey.review_topics job d74ae521-321b-4b9e-9faa-654a430f911b
+client.query: 1000
+client.list_rows: 1000
+read_gbq: 1000
+sales_dw.stays: sent 1000, stored 1000
+sales_dw.listings: sent 825, stored 825
+sales_dw.neighbourhoods: sent 97, stored 97
+survey.reviews_combined: sent 1000, stored 1000
+survey.review_topics: sent 1563, stored 1563
