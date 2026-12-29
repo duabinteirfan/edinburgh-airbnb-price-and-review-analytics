@@ -13,7 +13,7 @@ TABLES = PROJECT / "outputs" / "tables"
 for folder in (PROCESSED, FIGURES, TABLES):
     folder.mkdir(parents=True, exist_ok=True)
 
-HDFS = "hdfs://localhost:9000/user/dua/airbnb"
+HDFS = "hdfs://localhost:9100/user/dua/airbnb"
 
 # A listing is "High" when its overall rating is 4.8 or more (approved proposal).
 HIGH_RATING = 4.8

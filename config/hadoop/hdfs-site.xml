@@ -4,4 +4,10 @@
   <property><name>dfs.replication</name><value>1</value></property>
   <property><name>dfs.namenode.name.dir</name><value>file://${user.home}/airbnb-hdfs/namenode</value></property>
   <property><name>dfs.datanode.data.dir</name><value>file://${user.home}/airbnb-hdfs/datanode</value></property>
+  <!-- Own ports, so this project never meets another Hadoop on the same computer -->
+  <property><name>dfs.namenode.http-address</name><value>localhost:9970</value></property>
+  <property><name>dfs.namenode.secondary.http-address</name><value>localhost:9968</value></property>
+  <property><name>dfs.datanode.address</name><value>localhost:9966</value></property>
+  <property><name>dfs.datanode.http.address</name><value>localhost:9964</value></property>
+  <property><name>dfs.datanode.ipc.address</name><value>localhost:9967</value></property>
 </configuration>
