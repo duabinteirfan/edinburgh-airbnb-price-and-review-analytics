@@ -39,6 +39,9 @@ def score(text):
     words = re.findall(r"[^\W\d_]+", text.lower())
     english = sum(w in ENGLISH for w in words)
     other = sum(w in OTHER for w in words)
+    # TextBlob scores US "cozy" as negative but UK "cosy" as positive, so the
+    # spelling is made the same first.
+    text = re.sub(r"\b(co)z(y|ier|iest|iness)\b", r"\1s\2", text, flags=re.IGNORECASE)
     result = TextBlob(text).sentiment
     # Very short reviews ("Great flat!") have no common words, so a word
     # that TextBlob recognises also counts as English.
