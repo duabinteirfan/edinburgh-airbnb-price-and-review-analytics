@@ -13,7 +13,7 @@ What sets the price of an Airbnb in Edinburgh, and what goes with a high guest r
 - **Rating class:** logistic regression is right 72% of the time, against 65% for always answering "High". Without superhost status it drops to 64%.
 - **Reviews and ratings:** listings with more positive reviews do have higher ratings. The link is moderate (rank correlation 0.32).
 
-Full results and limits: [docs/findings.md](docs/findings.md). Every column: [docs/data_dictionary.md](docs/data_dictionary.md). What is done and what is left: [docs/progress.md](docs/progress.md).
+Full results and limits: [docs/findings.md](docs/findings.md). Every column: [docs/data_dictionary.md](docs/data_dictionary.md). How the data moves: [docs/architecture.md](docs/architecture.md). What is done and what is left: [docs/progress.md](docs/progress.md).
 
 ## Simulated columns
 
@@ -40,6 +40,7 @@ Notebook order: `part1_eda_pyspark`, `part2_analysis_sql`, `sentiment_vs_rating`
 |---|---|
 | Rating web apps | `python src/rating_apps.py logistic` or `forest` |
 | Streaming | `python src/stream_prepare.py`, then `src/stream_copy.sh`, and in another terminal `python src/stream_run.py console` |
+| Screenshot helper | `./shots.sh`, or `./shots.sh 23` to start from screen 23, or `./shots.sh list` |
 | Access control test | `src/access_control.sh` |
 | BigQuery tables | `python src/bigquery_etl.py` (add `--dry-run` to test without Google) |
 | BigQuery queries | `python src/run_bigquery_sql.py 2018-03-01` |

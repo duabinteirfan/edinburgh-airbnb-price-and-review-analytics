@@ -1,12 +1,12 @@
 BigQuery results, month 2018-03, project bda-dua-374531
 
 1. Trips, distance and money in the month
-job 45183383-e07b-4c05-926d-9ed2163c4254 | 4.11 GB read | 1 rows
+job a6e93d41-2ec9-4117-bc42-01eac7680b06 | 4.11 GB read | 1 rows
   trips  mean_miles          total_paid
 9430358 2.860000000 150558626.440000000
 
 2. Trips per day
-job 89a5043f-e975-4c15-8e75-833ae0c506ec | 0.82 GB read | 31 rows
+job 5a9925b3-5674-48e4-84af-f2da024a19d6 | 0.82 GB read | 31 rows
        day  trips
 2018-03-01 332862
 2018-03-02 326980
@@ -22,7 +22,7 @@ job 89a5043f-e975-4c15-8e75-833ae0c506ec | 0.82 GB read | 31 rows
 2018-03-12 293877
 
 3. Trips per hour of the day
-job 11eb360f-0815-4064-9ca0-95906ed5eed6 | 0.82 GB read | 24 rows
+job f3d1cf69-cbd4-45b2-b5a8-eac61bb32a70 | 0.82 GB read | 24 rows
  hour  trips
     0 297835
     1 202536
@@ -38,7 +38,7 @@ job 11eb360f-0815-4064-9ca0-95906ed5eed6 | 0.82 GB read | 24 rows
    11 450300
 
 4. Payment types
-job 2c386a6d-7f57-4ae5-9317-113511036503 | 2.78 GB read | 4 rows
+job aefde1fb-44db-424c-9b1f-f29a5e4a33a3 | 2.78 GB read | 4 rows
 payment_type   trips    mean_tip
            1 6560928 2.660000000
            2 2804857        0E-9
@@ -46,7 +46,7 @@ payment_type   trips    mean_tip
            4   13594        0E-9
 
 5. Busiest pickup zones
-job 69a2f71f-7216-4d5d-8111-c54137a9c485 | 1.32 GB read | 10 rows
+job 83eb3410-ecae-4284-9132-10ffa5555ba3 | 1.32 GB read | 10 rows
                    zone_name   borough  trips
        Upper East Side South Manhattan 371572
               Midtown Center Manhattan 366675
@@ -60,7 +60,7 @@ Penn Station/Madison Sq West Manhattan 315740
          Lincoln Square East Manhattan 268670
 
 6. Fare per mile by borough
-job e3991ff3-e115-4d11-b341-0a2f6e0abbaa | 4.61 GB read | 6 rows
+job cc58cbf5-fdba-412a-aeba-0fa3f141d083 | 4.61 GB read | 6 rows
       borough   trips fare_per_mile
           EWR     175   9.370000000
     Manhattan 8531468   4.770000000
@@ -70,7 +70,7 @@ Staten Island     103   3.570000000
        Queens  550805   3.110000000
 
 7. Dearest routes with at least 500 trips
-job 72e88bd1-50ae-4f06-9274-1e529240011e | 3.46 GB read | 10 rows
+job e9b5de14-fa90-4a58-9850-65da24ccc990 | 3.46 GB read | 10 rows
 pickup_location_id dropoff_location_id  trips    mean_fare
                264                 265    665 94.560000000
                107                   4   2621 89.510000000
@@ -84,7 +84,7 @@ pickup_location_id dropoff_location_id  trips    mean_fare
                161                   1   1153 72.480000000
 
 8. Three busiest zones of each day (window function)
-job dfbd86d3-a814-4461-b71b-1df6158c48f8 | 1.32 GB read | 93 rows
+job 1e9de4a7-661e-4468-b090-d679ad1d0cc5 | 1.32 GB read | 93 rows
        day pickup_location_id  trips
 2018-03-01                237  14421
 2018-03-01                161  14335
@@ -100,7 +100,7 @@ job dfbd86d3-a814-4461-b71b-1df6158c48f8 | 1.32 GB read | 93 rows
 2018-03-04                186   9915
 
 9. Seven-day moving average
-job fa1e9c4a-da29-4320-9733-30ce00a15c5e | 0.82 GB read | 31 rows
+job a8a2f0f1-5626-4a2a-b16a-877e0bd60482 | 0.82 GB read | 31 rows
        day  trips  moving_average
 2018-03-01 332862        332862.0
 2018-03-02 326980        329921.0
@@ -116,12 +116,12 @@ job fa1e9c4a-da29-4320-9733-30ce00a15c5e | 0.82 GB read | 31 rows
 2018-03-12 293877        305525.0
 
 10. Anomalies: impossible trips
-job be55b77a-e4df-4752-be09-23c36ffab23d | 4.94 GB read | 1 rows
+job 8b093343-e637-4aef-8cf5-f6c784b2dbaf | 4.94 GB read | 1 rows
  no_fare  no_distance  no_time  very_high_fare
     7828        60898     7779              39
 
 Own data: stays priced at more than twice the median of their neighbourhood
-job b3d67469-21b7-4429-a876-9e4bf12d78c0 | 0.00 GB read | 68 rows
+job 0defef53-f4f0-4c22-815f-99b17da0e135 | 0.00 GB read | 68 rows
           review_id                           neighbourhood   price  median_price  times_median
 1247774879586585218    Inverleith, Goldenacre and Warriston  660.50         28.35         23.30
 1540549649842813559                           New Town West 2518.00        250.00         10.07

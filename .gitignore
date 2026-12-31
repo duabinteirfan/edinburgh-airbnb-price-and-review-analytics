@@ -15,3 +15,7 @@ __pycache__/
 spark-warehouse/
 metastore_db/
 logs/
+# Kept on this computer: the email screenshot shows private addresses
+evidence/
+submission/
+report/Edinburgh_Airbnb_Print_File.docx

@@ -21,6 +21,15 @@ The handwritten logbook, hand calculations and hand drawing are not needed: the 
 | 17:14 to 17:49 | 7.1 to 7.5, 7.8 | Power BI report, new colours, part code | 6,342 listings, 7 pages |
 | after 17:49 | 7.8, 8.1, 8.3, 8.4 | Word cloud, report, poster, slides | `report/` |
 
+## 31 December 2026
+
+| Steps | What was done | Result |
+|---|---|---|
+| 8.1, 8.3 | Report rewritten in simple words without tables; poster changed to A3 | `report/` |
+| 8.2 | Architecture notes | `docs/architecture.md` |
+| All | `shots.sh` written and all 79 screens tested | same numbers as on 29 December |
+| 3.3 to 3.10 | BigQuery load and queries run again | same row counts; new job IDs in `docs/bigquery_query_output.txt` |
+
 ## Errors and fixes
 
 | Error | Cause | Fix |
